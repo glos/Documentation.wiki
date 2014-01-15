@@ -3,7 +3,7 @@
 * [Boater's Tool](https://github.com/glos/Documentation/wiki/Boaters)
 * [CiviCRM](https://github.com/glos/Documentation/wiki/CiviCRM)
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
-* GLATOSWeb
+* [GLATOSWeb](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
 
 ### Backend documentation
