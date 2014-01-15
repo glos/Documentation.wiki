@@ -5,7 +5,7 @@
 * Asset management viewer
 * myGLOS
 * CiviCRM
-* GeoNetwork
+* [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * Other
 
 ### Backend documentation
