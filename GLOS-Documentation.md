@@ -2,7 +2,7 @@
 ### Application documentation
 * Portal
 * GLATOSWeb
-* Asset management viewer
+* [Asset Management Viewer](https://github.com/glos/Documentation/wiki/Asset-Management)
 * myGLOS
 * CiviCRM
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
