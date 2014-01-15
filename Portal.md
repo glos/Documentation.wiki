@@ -3,4 +3,5 @@
 
 ***
 ### Links
-[GLOS Data Portal access](http://data.glos.us/portal/)
+* [GLOS Data Portal access](http://data.glos.us/portal/)
+* [Old Observations Explorer](http://data.glos.us/obs/)
