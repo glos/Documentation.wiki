@@ -1,5 +1,4 @@
 ### Server documentation
-### Password locker
 ### Application documentation
 * Portal
 * GLATOSWeb
@@ -14,3 +13,5 @@
 * MTRI "build a service"
 * NODC NetCDF generation
 * QARTOD
+
+### Password locker
