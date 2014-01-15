@@ -1,4 +1,6 @@
 ### Application documentation
+* Alerts
+* Boater's Tool
 * CiviCRM
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * GLATOSWeb
