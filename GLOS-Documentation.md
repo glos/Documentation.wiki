@@ -1,4 +1,3 @@
-### Server documentation
 ### Application documentation
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
 * GLATOSWeb
@@ -17,3 +16,5 @@
 * [myGLOS](https://github.com/glos/Documentation/wiki/myGLOS)
 
 ### Password locker
+
+### Server documentation
