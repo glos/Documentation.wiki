@@ -1,6 +1,6 @@
 ### Server documentation
 ### Application documentation
-* Portal
+* [Portal](https://github.com/glos/Documentation/wiki/Portal)
 * GLATOSWeb
 * myGLOS
 * CiviCRM
