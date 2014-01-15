@@ -1,5 +1,3 @@
-# Welcome to the GLOS Documentation wiki!
-
 ### Server documentation
 ### Password locker
 ### Application documentation
