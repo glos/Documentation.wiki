@@ -4,14 +4,12 @@
 * GLATOSWeb
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
 
-***
 ### Backend documentation
 * Cookbook
 * MTRI "build a service"
 * NODC NetCDF generation
 * QARTOD
 
-***
 ### Process and Planning documentation
 Future Applications
 * [Asset Management Viewer](https://github.com/glos/Documentation/wiki/Asset-Management)
@@ -23,8 +21,6 @@ Planning
 Processes
 * [Metadata]((https://github.com/glos/Documentation/wiki/Metadata)
 
-***
 ### Password locker
 
-***
 ### Server documentation
