@@ -1,8 +1,8 @@
 ### Application documentation
-* [Portal](https://github.com/glos/Documentation/wiki/Portal)
-* GLATOSWeb
 * CiviCRM
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
+* GLATOSWeb
+* [Portal](https://github.com/glos/Documentation/wiki/Portal)
 
 ### Backend documentation
 * Cookbook
