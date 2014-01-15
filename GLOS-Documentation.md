@@ -3,7 +3,6 @@
 * GLATOSWeb
 * CiviCRM
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
-* Other
 
 ### Backend documentation
 * Cookbook
