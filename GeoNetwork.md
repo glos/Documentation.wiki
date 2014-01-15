@@ -1,5 +1,5 @@
 ### Changes / Migration
-[GLOS Changes to GeoNetwork](https://drive.google.com/file/d/0B-PEAsy-rUDIbjRZYk9SVm01VUU/edit?usp=sharing)
+* [GLOS Changes to GeoNetwork](https://drive.google.com/file/d/0B-PEAsy-rUDIbjRZYk9SVm01VUU/edit?usp=sharing)
 
 ***
 
