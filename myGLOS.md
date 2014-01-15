@@ -1,0 +1,1 @@
+* [myGLOS (initial thoughts)](https://drive.google.com/file/d/0B7pJZVmOuWvzcTJDdUtIcnRVdGs/edit?usp=sharing)
