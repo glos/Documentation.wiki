@@ -1,3 +1,5 @@
+NOTE: Following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation. Most other items are incomplete as well. Please update as appropriate.
+
 ### Application documentation
 * Alerts
 * Boater's Tool
@@ -21,8 +23,9 @@ Planning
 * [DRAFT DMAC Strategic Action Plan 2014](https://drive.google.com/file/d/0B7pJZVmOuWvzc3RUd29XLWZRdVU/edit?usp=sharing)
 
 Processes
-* [Metadata]((https://github.com/glos/Documentation/wiki/Metadata)
+* [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
 ### Password locker
+* [LastPass](https://github.com/glos/Documentation/wiki/Password)
 
 ### Server documentation
