@@ -26,6 +26,6 @@ Processes
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
 ### Password locker
-* [LastPass](https://github.com/glos/Documentation/wiki/Password)
+* [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
 
 ### Server documentation
