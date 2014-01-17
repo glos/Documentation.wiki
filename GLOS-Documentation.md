@@ -1,4 +1,4 @@
-NOTE: Following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation. Most other items are incomplete as well. Please update as appropriate.
+The following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation. Most other items are incomplete as well. Please update as appropriate.
 
 ### Application documentation
 * Alerts
