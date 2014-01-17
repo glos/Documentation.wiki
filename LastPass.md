@@ -1,1 +1,1 @@
-[LastPass Enterprise User Manual](https://enterprise.lastpass.com/full.php)
+[LastPass Enterprise User Manual](https://enterprise.lastpass.com/full.pdf)
