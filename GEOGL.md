@@ -1,1 +1,1 @@
-*[Drupal Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzNXFFM0FvVmRyNlk/edit?usp=sharing)
+* [Drupal Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzNXFFM0FvVmRyNlk/edit?usp=sharing)
