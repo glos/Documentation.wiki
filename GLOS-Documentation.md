@@ -4,18 +4,18 @@ _The following items are currently supported by the GLOS DMAC team. Items withou
 dmac.glos.us
 
 ### Application documentation
-* Alerts
-* Boater's Tool
-* CiviCRM
+* Alerts (LimnoTech)
+* Boater's Tool (ASA)
+* CiviCRM (GLOS)
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
-* GLATOSWeb
+* GLATOSWeb (ASA)
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
 
 ### Backend documentation
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook)
-* MTRI "build a service"
-* NODC NetCDF generation
-* QARTOD
+* MTRI "build a service" (MTRI)
+* NODC NetCDF generation (GLC)
+* QARTOD (GLC)
 
 ### Process and Planning documentation
 Future Applications
@@ -32,6 +32,9 @@ Processes
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
 
 ### Server documentation
+
+* Current configuration (GLC/ASA)
+* Recommended configuration (ASA)
 
 ### Other
 * [GEO-Greatlakes website (GEOSS Testbed)](https://github.com/glos/Documentation/wiki/GEOGL)
