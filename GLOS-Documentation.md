@@ -33,7 +33,7 @@ Processes
 
 ### Server documentation
 
-* Current configuration (GLC/ASA)
+* [Current configuration (GLC/ASA)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing) (GLC/ASA) __(NOTE: This document has had all passwords that are in the protected document stripped out of it. We will be using LastPass to store passwords.)___
 * Recommended configuration (ASA)
 
 ### Other
