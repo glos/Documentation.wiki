@@ -3,7 +3,7 @@ _The following items are currently supported by the GLOS DMAC team. Items withou
 ### Support
 dmac.glos.us@gmail.com
 * [Google Drive (document storage)](http://drive.google.com)
-* [Google Analytics](https://www.google.com/analytics/web/?et=&authuser=#home/a46453507w77465209p80079309/)
+* [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
 ### Application documentation
 * Alerts (LimnoTech)
