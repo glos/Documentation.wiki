@@ -6,8 +6,8 @@ dmac.glos.us@gmail.com
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
 ### Application documentation
-* Alerts (LimnoTech)
-* [Boater's Tool (ASA)](https://github.com/glos/Documentation/wiki/Boater%27s-Tool)
+* [Alerts (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
+* [Boater's Tool (ASA)](https://github.com/glos/Documentation/wiki/Boaters)
 * CiviCRM (GLOS)
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * GLATOSWeb (ASA)
