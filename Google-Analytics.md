@@ -1,5 +1,5 @@
 ### Portal
-* [Documents from Devra (on Google Drive)](https://drive.google.com/folderview?id=0B7pJZVmOuWvzOHpMcGh4c01fczg&usp=sharing)
+* [Google Analytics Monthly Reports (on Google Drive)](https://drive.google.com/folderview?id=0B7pJZVmOuWvzOHpMcGh4c01fczg&usp=sharing)
 (NOTE: GLOS and Limno hits filtered out of reports)
 
 ### GEO-Great Lakes Website
