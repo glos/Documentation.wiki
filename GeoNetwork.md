@@ -1,5 +1,5 @@
 ### Changes / Migration
-* [Migration 2.8 to 2.10 Instructions](https://drive.google.com/file/d/0B7pJZVmOuWvzaVNUb2FpSGtLU1k/view?usp=sharing)
+* [Migration 2.8 to 2.10 Instructions](https://docs.google.com/document/d/1Ru4_TD0RotsaQ0eyvwHPLcppmx2iYoXNUnhAWLKEz_0/edit?usp=sharing)
 * [GLOS Changes to GeoNetwork](https://drive.google.com/file/d/0B-PEAsy-rUDIbjRZYk9SVm01VUU/edit?usp=sharing)
 
 ### Links
