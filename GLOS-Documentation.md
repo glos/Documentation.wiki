@@ -17,6 +17,9 @@ dmac.glos.us@gmail.com
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook)
 * MTRI "build a service" (MTRI)
 * NODC NetCDF generation (GLC)
+
+### Quality Assurance / Quality Control documentation
+* [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
 * QARTOD (GLC)
 
 ### Process and Planning documentation
@@ -25,7 +28,7 @@ Future Applications
 * [myGLOS](https://github.com/glos/Documentation/wiki/myGLOS)
 
 Planning
-* [DRAFT DMAC Strategic Action Plan 2014](https://drive.google.com/file/d/0B7pJZVmOuWvzc3RUd29XLWZRdVU/edit?usp=sharing)
+* [DRAFT DMAC Strategic Action Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
 
 Processes
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
