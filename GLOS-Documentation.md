@@ -10,7 +10,7 @@ dmac.glos.us@gmail.com
 * Old for reference only - see above document for current [Configuration (GLC/ASA)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing) (GLC/ASA) 
 
 ### Backend documentation
-* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook)
+* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment guide for PI's
 * MTRI "build a service" (MTRI)
 * NODC NetCDF generation (GLC)
 
