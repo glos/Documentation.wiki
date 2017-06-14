@@ -5,6 +5,17 @@ dmac.glos.us@gmail.com
 * [Google Drive (document storage)](http://drive.google.com)
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
+### Server documentation
+* NEW edited by ASA Nov.2016! [Annotated Master GLOS Documentation](https://docs.google.com/document/d/1IyiwOKmEzvyFur8UtD09Svb_2BMMZSvDUtRq7VDdCLQ/edit?ts=59414c34#heading=h.i4r5ltsqjiox)
+* [Current configuration (GLC/ASA)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing) (GLC/ASA) 
+_(NOTE: This document has had all passwords that are in the protected document stripped out of it. We will be using LastPass to store passwords.)_
+* Recommended configuration (ASA)
+
+### Backend documentation
+* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook)
+* MTRI "build a service" (MTRI)
+* NODC NetCDF generation (GLC)
+
 ### Application documentation
 * [Alerts (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
 * [Boater's Tool (ASA)](https://github.com/glos/Documentation/wiki/Boaters)
@@ -13,10 +24,7 @@ dmac.glos.us@gmail.com
 * [GLATOSWeb (ASA)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
 
-### Backend documentation
-* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook)
-* MTRI "build a service" (MTRI)
-* NODC NetCDF generation (GLC)
+
 
 ### Quality Assurance / Quality Control documentation
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
@@ -35,13 +43,6 @@ Processes
 
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
-
-### Server documentation
-
-* [Current configuration (GLC/ASA)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing) (GLC/ASA) 
-
-_(NOTE: This document has had all passwords that are in the protected document stripped out of it. We will be using LastPass to store passwords.)_
-* Recommended configuration (ASA)
 
 ### Other
 * [GEO-Greatlakes website (GEOSS Testbed)](https://github.com/glos/Documentation/wiki/GEOGL)
