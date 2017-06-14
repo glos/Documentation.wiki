@@ -2,7 +2,7 @@ _The following items are currently supported by the GLOS DMAC team. Items withou
 
 ### Support
 dmac.glos.us@gmail.com
-* [Google Drive (document storage)](http://drive.google.com)
+* [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
 ### Server documentation
