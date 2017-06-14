@@ -6,11 +6,11 @@ dmac.glos.us@gmail.com
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
 ### Server documentation
-* [Annotated Master GLOS Documentation](https://docs.google.com/document/d/1IyiwOKmEzvyFur8UtD09Svb_2BMMZSvDUtRq7VDdCLQ/edit?ts=59414c34#heading=h.i4r5ltsqjiox) NEW edited by ASA Nov.2016! This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
+* [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) NEW edited by ASA Nov.2016! This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
 * Old for reference only - see above document for current [Configuration (GLC/ASA)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing) (GLC/ASA) 
 
 ### Backend documentation
-* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment guide for PI's
+* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
 * MTRI "build a service" (MTRI)
 * NODC NetCDF generation (GLC)
 
