@@ -49,5 +49,6 @@ Processes
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
 
-### Other
-* [GEO-Greatlakes website (GEOSS Testbed)](https://github.com/glos/Documentation/wiki/GEOGL)
+### Other Websites or Products supported
+* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEOGL)
+* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/CoordComm)
