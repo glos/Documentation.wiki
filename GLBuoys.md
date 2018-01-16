@@ -1,3 +1,5 @@
+The Great Lakes Observing System’s Great Lakes Buoy Portal provides users with near real-time weather, wave, and water quality conditions observed in the Great Lakes. The portal also allows users to check weather and wave forecasts, and to view hazard information from the National Weather Service. Observations come from both privately- and publicly-owned buoys. Forecasts are from NOAA’s Great Lakes Environmental Research Laboratory's Great Lakes Coastal Forecasting System and the National Weather Service are used.
+
 ### Documentation
 * [GLBuoys structure](https://drive.google.com/open?id=1t_qTG4XkD8h6OBuy-aRU_CQ08PirHmOf)
 
