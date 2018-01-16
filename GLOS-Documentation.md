@@ -1,10 +1,9 @@
 _The following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation. Most other items are incomplete as well. Please update as appropriate._
 
 ### Support
-dmac@glos.us
+Emails: dmac@glos.us ; metadata@glos.us
 
-metadata@glos.us
-
+* [github repositories](https://github.com/glos)
 * [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
