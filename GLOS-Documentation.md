@@ -19,7 +19,7 @@ metadata@glos.us
 
 ### Application documentation (current)
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
-* [Data Portal](https://github.com/glos/Documentation/wiki/Portal)
+* [Data Portal](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS))
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [GLBuoys](https://github.com/glos/Documentation/wiki/GLBuoys)
