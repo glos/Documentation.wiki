@@ -16,8 +16,7 @@ dmac.glos.us@gmail.com
 
 ### Application documentation
 * [Alerts (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
-* [Boater's Tool (now: Boater's View - Oceansmap) (RPS)](https://github.com/glos/Documentation/wiki/Boaters)
-* CiviCRM (GLOS)
+* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters)
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [GLATOSWeb (ASA)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
