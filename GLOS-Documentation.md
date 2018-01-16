@@ -16,11 +16,12 @@ dmac.glos.us@gmail.com
 
 ### Application documentation
 * [Alerts (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
-* [Boater's Tool (ASA)](https://github.com/glos/Documentation/wiki/Boaters)
+* [Boater's Tool (now: Boater's View - Oceansmap) (RPS)](https://github.com/glos/Documentation/wiki/Boaters)
 * CiviCRM (GLOS)
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [GLATOSWeb (ASA)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [Portal](https://github.com/glos/Documentation/wiki/Portal)
+* [GLBuoys](https://github.com/glos/Documentation/wiki/GLBuoys)
 
 ### Quality Assurance / Quality Control documentation
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
@@ -32,7 +33,7 @@ Future Applications
 * [myGLOS](https://github.com/glos/Documentation/wiki/myGLOS)
 
 Planning
-* [DRAFT DMAC Strategic Action Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
+* [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
 
 Processes
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
