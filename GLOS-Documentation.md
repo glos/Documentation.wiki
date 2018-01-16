@@ -45,14 +45,13 @@ metadata@glos.us
 * QARTOD (DMAC)
 
 ### Process and Planning documentation
-* Future Applications
+**Future Applications**
 
+**Planning**
+[DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
 
-*Planning
- * [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
-
-* Processes
- * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
+**Processes**
+[Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
