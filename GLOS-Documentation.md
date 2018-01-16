@@ -25,7 +25,7 @@ metadata@glos.us
 * [GLBuoys](https://github.com/glos/Documentation/wiki/GLBuoys)
 * [HABs Portal (prototype) (RPS)](https://github.com/glos/Documentation/wiki/HABs)
 * [Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
-* [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/PointQuery)
+* [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
 * [Web Services](https://github.com/glos/Documentation/wiki/WebSvcs)
   * Thredds
   * GetCaps
