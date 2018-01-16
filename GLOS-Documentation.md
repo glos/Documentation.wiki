@@ -32,6 +32,10 @@ metadata@glos.us
 * [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters)
 * [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
 
+### Other Websites or Products supported
+* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEOGL)
+* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/CoordComm)
+
 ### Quality Assurance / Quality Control documentation
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
 * QARTOD (DMAC)
@@ -48,7 +52,3 @@ Processes
 
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
-
-### Other Websites or Products supported
-* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEOGL)
-* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/CoordComm)
