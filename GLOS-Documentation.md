@@ -1,16 +1,20 @@
 _The following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation. Most other items are incomplete as well. Please update as appropriate._
 
 ### Support
-dmac.glos.us@gmail.com
+dmac@glos.us
+metadata@glos.us
+
 * [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
 ### Server documentation
 * [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) NEW edited by ASA Nov.2016! This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
+
 * Old for reference only - see above document for current [Configuration (GLC/ASA)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing) (GLC/ASA) 
 
 ### Backend documentation
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
+* [Adding station to obs](https://drive.google.com/open?id=1XS5yPHkJ1ZcWH55z3P_vb0F5mIi5xvmu)
 * NODC NetCDF generation (GLC)
 
 ### Application documentation (current)
