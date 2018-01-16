@@ -46,6 +46,7 @@ metadata@glos.us
 
 ### Process and Planning documentation
 **Future Applications**
+* Updated Alerts
 
 **Planning**
 * [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
