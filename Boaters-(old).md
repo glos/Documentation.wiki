@@ -1,3 +1,5 @@
+Note: Documentation for archival purposes only as the boater's tool is now deprecated and we are using a specialized view of the Data Portal using OceansMap.
+
 ### Documents on Google Drive:
 
 * [Boat Launch and Marine Resources (xls)](https://drive.google.com/file/d/0B7pJZVmOuWvzUHppaXRHWWtjTHc/edit?usp=sharing)
