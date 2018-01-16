@@ -12,4 +12,4 @@ The first generation of this tool was developed in collaboration with New York S
 
 ### Links
 * [Boater's View website](http://boaters.glos.us/)
-* [github issue tracking](https://github.com/glos/GLBuoys/issues)
+* [github issue tracking](https://github.com/glos/myglos/issues?utf8=%E2%9C%93&q=is%3Aissue+boater+) - part of Data Portal/myGLOS
