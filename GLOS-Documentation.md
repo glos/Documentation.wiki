@@ -48,10 +48,10 @@ metadata@glos.us
 **Future Applications**
 
 **Planning**
-[DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
+* [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
 
 **Processes**
-[Metadata](https://github.com/glos/Documentation/wiki/Metadata)
+* [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
