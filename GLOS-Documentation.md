@@ -37,7 +37,7 @@ metadata@glos.us
 * [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
 
 ### Other Websites or Products supported
-* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEOGL)
+* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
 * [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/CoordComm)
 
 ### Quality Assurance / Quality Control documentation
