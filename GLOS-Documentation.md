@@ -38,8 +38,7 @@ metadata@glos.us
 
 ### Process and Planning documentation
 Future Applications
-* [Asset Management Viewer](https://github.com/glos/Documentation/wiki/Asset-Management)
-* [myGLOS](https://github.com/glos/Documentation/wiki/myGLOS)
+
 
 Planning
 * [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
