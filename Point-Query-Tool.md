@@ -3,5 +3,5 @@ The NOAA Great Lakes Coastal Forecasting System is a numerical model that calcul
 ### Documentation
 
 ### Links
-[Point Query Tool](http://data.glos.us/glcfs/)
-[thredds](http://tds.glos.us/thredds/glcfs/glcfs.html)
+* [Point Query Tool](http://data.glos.us/glcfs/)
+* [thredds](http://tds.glos.us/thredds/glcfs/glcfs.html)
