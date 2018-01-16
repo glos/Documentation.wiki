@@ -3,6 +3,7 @@
 
 ### Links
 * [GLOS Data Portal access](http://data.glos.us/portal/)
+* [github issues tracking](https://github.com/glos/myglos/issues)
 * [Old Observations Explorer](http://data.glos.us/obs/)
 
 ### Project Planning for myGLOS
