@@ -11,20 +11,26 @@ dmac.glos.us@gmail.com
 
 ### Backend documentation
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
-* MTRI "build a service" (MTRI)
 * NODC NetCDF generation (GLC)
 
-### Application documentation
-* [Alerts (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
-* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters)
+### Application documentation (current)
+* [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
+* [Data Portal](https://github.com/glos/Documentation/wiki/Portal)
 * [GeoNetwork](https://github.com/glos/Documentation/wiki/GeoNetwork)
-* [GLATOSWeb (ASA)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
-* [Portal](https://github.com/glos/Documentation/wiki/Portal)
+* [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [GLBuoys](https://github.com/glos/Documentation/wiki/GLBuoys)
+* [HABs Portal (prototype) (RPS)](https://github.com/glos/Documentation/wiki/HABs)
+* [Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/NutrientTracker)
+* [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/PointQuery)
+
+### Application documentation (archive)
+* [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
+* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters)
+* [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
 
 ### Quality Assurance / Quality Control documentation
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
-* QARTOD (GLC)
+* QARTOD (DMAC)
 
 ### Process and Planning documentation
 Future Applications
