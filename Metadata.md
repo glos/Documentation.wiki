@@ -2,6 +2,7 @@
 metadata@glos.us
 
 ### Documentation
+See: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoNetwork)
 
 ### Links
 * [GeoNetwork](http://data.glos.us/metadata)
