@@ -26,6 +26,10 @@ metadata@glos.us
 * [HABs Portal (prototype) (RPS)](https://github.com/glos/Documentation/wiki/HABs)
 * [Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/NutrientTracker)
 * [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/PointQuery)
+* [Web Services]
+** Thredds
+** GetCaps
+** IOOS Catalog
 
 ### Application documentation (archive)
 * [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
