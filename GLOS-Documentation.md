@@ -49,6 +49,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * Updated Alerts
 
 **Planning**
+* [GLOS IOOS Certification](https://www.glos.us/ioos-certification/) - links to many documents that support the GLOS Certification process
 * [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
 
 **Processes**
