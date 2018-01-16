@@ -38,7 +38,7 @@ metadata@glos.us
 
 ### Other Websites or Products supported
 * [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
-* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/CoordComm)
+* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/Coordinating-Committee)
 
 ### Quality Assurance / Quality Control documentation
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
