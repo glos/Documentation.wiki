@@ -4,8 +4,4 @@ Heidelberg University collects water samples on the Maumee River at least daily 
 ### Documentation
 
 ### Links
-[Maumee River Nutrient Tracker](http://data.glos.us/maumee/)
-### Documentation
-
-### Links
 * [Maumee River Nutrient Tracker](http://data.glos.us/maumee/)
