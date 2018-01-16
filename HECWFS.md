@@ -1,0 +1,1 @@
+The HECWFS product http://data.glos.us/hecwfs is deprecated. Content is now accessible in the GLOS Data Portal.  Permalink: http://portal.glos.us/?map=MzkyNTljMjYtNjIxMS00ZThlLTk4YzMtMTczOTdkMTYxNmIyOmhlY3dmcyAyMDE4&name=hecwfs+2018
