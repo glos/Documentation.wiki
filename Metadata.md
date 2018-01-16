@@ -1,5 +1,11 @@
+### Documentation
+
+### Links
+* [GeoNetwork](http://data.glos.us/metadata)
+* [Metadata Registration Form (2018)](http://www.glos.us/wp-content/uploads/2018/01/GLOS-METADATA-FORM.pdf)
+
+### Extras
 * [ISO 19115 "Geographic information--Metadata", 2003-05-01](https://drive.google.com/file/d/0B-PEAsy-rUDIWG1LV0ZZRGVmdUU/edit?usp=sharing)
-* [Metadata Registration Form](https://drive.google.com/file/d/0B-PEAsy-rUDIUTJwc0FsZUlfNUU/edit?usp=sharing)
 * [Metadata Workflow and Process Analysis](https://drive.google.com/file/d/0B-PEAsy-rUDIV1hubEtQRDdNUFU/edit?usp=sharing)
 * [Metadata Standards Comparison Detail (Dublin Core, ISO19115, GeoNetwork, GLOS)](https://drive.google.com/file/d/0B-PEAsy-rUDIRFZ6THBfVXZvVUk/edit?usp=sharing)
 * [Metadata Standards Comparison Simplified](https://drive.google.com/file/d/0B-PEAsy-rUDIc0EzVHhpTkhiQU0/edit?usp=sharing)
