@@ -14,7 +14,7 @@ metadata@glos.us
 
 ### Backend documentation
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
-* [Adding station to obs](https://drive.google.com/open?id=1XS5yPHkJ1ZcWH55z3P_vb0F5mIi5xvmu)
+* [Adding Stations to OBS](https://drive.google.com/open?id=1XS5yPHkJ1ZcWH55z3P_vb0F5mIi5xvmu)
 * NODC NetCDF generation (GLC)
 
 ### Application documentation (current)
