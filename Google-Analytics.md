@@ -1,5 +1,6 @@
 ### Portal et al
 * [Google Analytics Monthly Reports (on Google Drive)](https://drive.google.com/folderview?id=0B7pJZVmOuWvzOHpMcGh4c01fczg&usp=sharing)
+* [IOOS Metrics guidance](https://drive.google.com/open?id=1d6iUGJxesgQfaJQtcW9tpD4YguWPkSwl)
 * [Metrics taskforce spreadsheet](https://docs.google.com/spreadsheets/d/1yTRThhhhJPFrCuoBdZ0GDQl2vtrp5yaNfW8z7GWGCJU/edit?usp=sharing)
 * [Metric priorities document](https://docs.google.com/document/d/1d7uRiq9ZKC69TLUZnwUMOTtyM7YOd8gqUOS8WBXDGEc/edit)
 
