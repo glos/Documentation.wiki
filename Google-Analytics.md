@@ -3,7 +3,7 @@
 * [Metrics taskforce spreadsheet](https://docs.google.com/spreadsheets/d/1yTRThhhhJPFrCuoBdZ0GDQl2vtrp5yaNfW8z7GWGCJU/edit?usp=sharing)
 * [Metric priorities document](https://docs.google.com/document/d/1d7uRiq9ZKC69TLUZnwUMOTtyM7YOd8gqUOS8WBXDGEc/edit)
 
-  Report Cards
+**Report Cards**
 * [Portal Monthly Report Card](https://docs.google.com/spreadsheets/d/1Q6Gs-J6yaZFHOaRBYezbahteXP8K23gqiJH9bBx9Nb0/edit?usp=sharing)
 * [HABs Report Card](https://docs.google.com/spreadsheets/d/1Q6Gs-J6yaZFHOaRBYezbahteXP8K23gqiJH9bBx9Nb0/edit?usp=sharing)
 * [GLBuoys Report Card](https://docs.google.com/spreadsheets/d/1IefKi1IwKmCYFQwfl4AlXM5c04r0z2XRzcI1RS4EDmw/edit#gid=2041614704)
