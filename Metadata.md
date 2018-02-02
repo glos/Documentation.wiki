@@ -2,10 +2,11 @@
 metadata@glos.us
 
 ### Documentation
-See: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoNetwork)
+See also: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoNetwork)
 
 ### Links
-* [GeoNetwork](http://data.glos.us/metadata)
+* [GeoNetwork 2.10](http://data.glos.us/metadata)
+* [GeoNetwork help page](data.glos.us/metadata/srv/eng/help) - includes help on how to search GN but also definitions and assistance for users on filling out the metadata form
 * [Metadata Registration Form (2018)](http://www.glos.us/wp-content/uploads/2018/01/GLOS-METADATA-FORM.pdf)
 
 ### Extras
