@@ -11,4 +11,4 @@
 * [Boaters Report Card - on hiatus](https://docs.google.com/spreadsheets/d/1ro8oKYlFe8dMGprf5Qa2A4vZyZjTWLDla0SPnN4m9Rs/edit#gid=2041614704)
 
 **GEO-Great Lakes Website**
-* [Google Analytics site](https://www.google.com/analytics/web/?et=&authuser=#home/a46453507w77465209p80079309/)
+* Archive (GEO-GL is now part of the GLOS.us wordpress site)[Google Analytics site](https://www.google.com/analytics/web/?et=&authuser=#home/a46453507w77465209p80079309/)
