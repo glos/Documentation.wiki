@@ -42,7 +42,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 
 ### Quality Assurance / Quality Control documentation
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
-* QARTOD (DMAC)
+* [QARTOD (DMAC)](https://github.com/glos/Documentation/wiki/QARTOD-(DMAC))
 
 ### Process and Planning documentation
 **Future Applications**
