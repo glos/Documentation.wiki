@@ -14,7 +14,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 
 ### Backend documentation
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
-* [Adding New Buoys or Stations](https://github.com/glos/Documentation/wiki/Adding)
+* [Adding New Buoys or Stations](https://github.com/glos/Documentation/wiki/Adding-New-Buoys-or-Stations)
 * NODC NetCDF generation (GLC)
 
 ### Application documentation (current)
