@@ -10,4 +10,4 @@ If needed in HABs Portal, create HABs GitHub ticket for RPS to add.
 There is typically a time lag between time of adding to GN and appearance in Portal.  If station does not appear within a couple of hours, create a github ticket.
 
 ### Documentation
-* [Adding buoy to obs](https://drive.google.com/open?id=1XS5yPHkJ1ZcWH55z3P_vb0F5mIi5xvmu)
+* [Adding Stations to obs](https://drive.google.com/open?id=1XS5yPHkJ1ZcWH55z3P_vb0F5mIi5xvmu)
