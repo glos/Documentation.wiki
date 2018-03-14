@@ -34,6 +34,10 @@ Emails: dmac@glos.us ; metadata@glos.us
   * GetCaps
   * IOOS Catalog
 
+### Quality Assurance / Quality Control documentation
+* [GLOS QARTOD Wiki](https://github.com/glos/glos-qartod/wiki)
+* [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
+
 ### Application documentation (archive)
 * [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
 * [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters-(old))
@@ -42,10 +46,6 @@ Emails: dmac@glos.us ; metadata@glos.us
 ### Other Websites or Products supported
 * [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
 * [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/Coordinating-Committee)
-
-### Quality Assurance / Quality Control documentation
-* [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
-* [QARTOD (DMAC)](https://github.com/glos/Documentation/wiki/QARTOD-(DMAC))
 
 ### Process and Planning documentation
 **Future Applications**
