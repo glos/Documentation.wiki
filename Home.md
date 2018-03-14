@@ -18,6 +18,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
 * [Adding New Buoys or Stations](https://github.com/glos/Documentation/wiki/Adding-New-Buoys-or-Stations)
 * NODC NetCDF generation (GLC)
+* [GLCFS 50-day file transfer](https://github.com/glos/Documentation/wiki/GLCFS-%2250-day%22-file-transfer)
 
 ### Application documentation (current)
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
