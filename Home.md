@@ -1,4 +1,62 @@
-Welcome to the Documentation wiki!
+Welcome to the GLOS Documentation wiki!
 
-For actual wiki, go here:
-* [GLOS Documentation Wiki](https://github.com/glos/Documentation/wiki/GLOS-Documentation)
+_The following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation. Most other items are incomplete as well. Please update as appropriate._
+
+### Support
+Emails: dmac@glos.us ; metadata@glos.us
+
+* [github repositories](https://github.com/glos)
+* [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
+* [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
+
+### Server documentation
+* [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) edited by RPS Nov.2016 - This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
+
+* Old for reference only - see above document for current [Configuration (GLC/RPS)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing)
+
+### Backend documentation
+* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
+* [Adding New Buoys or Stations](https://github.com/glos/Documentation/wiki/Adding-New-Buoys-or-Stations)
+* NODC NetCDF generation (GLC)
+
+### Application documentation (current)
+* [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
+* [Data Portal (RPS OceansMap/LimnoTech GeoNetwork](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
+* [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
+* [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
+* [GLBuoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
+* [HABs Portal (RPS)](https://github.com/glos/Documentation/wiki/HABs)
+* [Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
+* [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
+* [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
+  * Thredds
+  * GetCaps
+  * IOOS Catalog
+
+### Application documentation (archive)
+* [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
+* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters-(old))
+* [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
+
+### Other Websites or Products supported
+* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
+* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/Coordinating-Committee)
+
+### Quality Assurance / Quality Control documentation
+* [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
+* [QARTOD (DMAC)](https://github.com/glos/Documentation/wiki/QARTOD-(DMAC))
+
+### Process and Planning documentation
+**Future Applications**
+* Updated Alerts
+
+**Planning**
+* [GLOS IOOS Certification](https://www.glos.us/ioos-certification/) - links to many documents that support the GLOS Certification process
+* [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
+
+**Processes**
+* [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
+
+### Password locker
+* [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
+
