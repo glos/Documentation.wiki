@@ -1,0 +1,1 @@
+![GLOS](https://www.glos.us/wp-content/themes/optimizer-child/img/GLOS_FinalLogoRBG_edit.png "Great Lakes Observing System Logo")
