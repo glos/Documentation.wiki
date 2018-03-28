@@ -3,6 +3,8 @@ metadata@glos.us
 
 ### Documentation
 See also: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoNetwork)
+* [QAQC form - send with new metadata or annual reports](https://drive.google.com/open?id=1VGCsooswT6VrUhj6fzzF4mH75S_Pnx9B)
+* [Example pull of metadata from GN for PI's](https://drive.google.com/open?id=13FRRFeb4tiR7okwoTXJS7Kf9Uh6nhwG-)
 
 ### Links
 * [GeoNetwork 2.10](http://data.glos.us/metadata)
