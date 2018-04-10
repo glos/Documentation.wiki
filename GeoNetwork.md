@@ -2,10 +2,10 @@
 
 ### Documentation
 
-For more details see the Metadata wiki page
-* [Adding a Buoy to GN / Link to GLOS Data Portal](https://drive.google.com/open?id=1f2984gn_-E6b7B0T5IpRpvpvbqhFCiDs)
-* [Buoy Season - Troubleshooting](https://drive.google.com/open?id=1qoS02rYcbwc7p0k0XH6ykD5dBSVEC0BZ)
-* [Diagram GN to Portal](https://drive.google.com/open?id=1gqyx3REnd2eoaviT9rHQFNqgM9SBphQT)
+See also: [metadata wiki page](https://github.com/glos/Documentation/wiki/metadata) for information on:
+* [Adding a Buoy to GN / Link to GLOS Data Portal]
+* [Buoy Season - Troubleshooting]
+* [Diagram GN to Portal]
 
 * [Migration 2.8 to 2.10 Instructions](https://docs.google.com/document/d/1Ru4_TD0RotsaQ0eyvwHPLcppmx2iYoXNUnhAWLKEz_0/edit?usp=sharing)
 * [GLOS Changes to GeoNetwork](https://drive.google.com/file/d/0B-PEAsy-rUDIbjRZYk9SVm01VUU/edit?usp=sharing)
