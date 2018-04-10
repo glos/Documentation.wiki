@@ -1,4 +1,4 @@
-### Support
+### Support email:
 metadata@glos.us
 
 ### Documentation
