@@ -1,4 +1,4 @@
-[GLOS Data Enrollment Guide (Cookbook) - Rev. Jun 2018](https://drive.google.com/open?id=1Lp_l_b8gXW9fIhERWbNCO6XkigOAxPd-)
+[GLOS Data Enrollment Guide (Cookbook) - Rev. Jun 2018](https://drive.google.com/open?id=1rA2iHXUyIn9mc_gZ69q_Mk6g4fXVqIAS)
 
 [GLOS Data Enrollment Guide (Cookbook) - Rev. Feb. 2018](https://drive.google.com/open?id=13PhCBfWmecejEgsZ094xBkQBs9XBJjrz)
 
