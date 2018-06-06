@@ -15,7 +15,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * Old for reference only - see above document for current [Configuration (GLC/RPS)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing)
 
 ### Backend documentation
-* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's
+* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's (Revised Feb. 2018)
 * [Adding New Buoys or Stations](https://github.com/glos/Documentation/wiki/Adding-New-Buoys-or-Stations)
 * NODC NetCDF generation (GLC)
 * [GLCFS 50-day file transfer](https://github.com/glos/Documentation/wiki/GLCFS-%2250-day%22-file-transfer)
