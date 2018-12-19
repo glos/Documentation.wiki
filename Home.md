@@ -30,9 +30,9 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [Data Portal (RPS OceansMap/LimnoTech GeoNetwork](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
 * [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
-* [GLBuoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
+* [GLBuoys - Great Lakes Buoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
 * [HABs Portal (RPS)](https://github.com/glos/Documentation/wiki/HABs)
-* [Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
+* [Maumee River Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
 * [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
   * Thredds
