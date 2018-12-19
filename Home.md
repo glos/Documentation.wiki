@@ -27,7 +27,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 
 ### Application documentation (current)
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
-* [Data Portal (RPS OceansMap/LimnoTech GeoNetwork](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
+* [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
 * [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [GLBuoys - Great Lakes Buoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
