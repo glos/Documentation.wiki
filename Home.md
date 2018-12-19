@@ -8,7 +8,6 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [github repositories](https://github.com/glos)
 * [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
-
 * [Data Dictionary](https://github.com/glos/docs/wiki/Dictionary_Ingested)
 
 ### Server documentation
