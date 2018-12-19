@@ -7,7 +7,7 @@ General overview
 
 [insert narrative here]
 
-# Ingestion [narrative]
+### Ingestion [narrative]
 
 * GLERL models narrative
 * Data and script file locations
@@ -17,13 +17,13 @@ General overview
 * NOAA Lake Erie HABs forecast images
 * Canadian water levels
 
-# Management/Storage [narrative]
+### Management/Storage [narrative]
 * Data file locations
 * OBS DB
 * TDS
 * 52N SOS
 
-# Excretion [narrative]
+### Excretion [narrative]
 * IOOS services
 * TDS
 * ERDDAP
@@ -33,5 +33,5 @@ General overview
 * NCEI submittal
 * Other
 
-# Products (see main wiki page for product support details)
+### Products (see main wiki page for product support details)
 * [Home](https://github.com/glos/Documentation/wiki)
