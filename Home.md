@@ -32,6 +32,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [GLBuoys - Great Lakes Buoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
 * [HABs Portal (RPS)](https://github.com/glos/Documentation/wiki/HABs)
+* [HEC (Huron-Erie Corridor) Spill Viewer (RPS)]
 * [Maumee River Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
 * [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
