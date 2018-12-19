@@ -1,12 +1,12 @@
-General overview 
+General overview
 
-Ingestion
-Overview, including key activities
-GLERL models
-Narrative
-Data and script file locations
-Buoys/other NRT
-...
+[insert narrative here]
+
+### Ingestion
+
+* GLERL models narrative
+# Data and script file locations
+# Buoys/other NRT
 Great Lakes water levels
 MTRI remote sensing products
 NOAA Lake Erie HABs forecast images
