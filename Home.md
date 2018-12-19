@@ -1,6 +1,6 @@
 Welcome to the GLOS Documentation wiki!
 
-_The following items are currently supported by the GLOS DMAC team. Items without linked pages are those which still need documentation._
+_The following items are currently supported by the GLOS DMAC team._
 
 ### Support
 Emails: dmac@glos.us ; metadata@glos.us
