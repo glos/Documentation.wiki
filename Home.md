@@ -25,7 +25,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * NODC NetCDF generation (GLC)
 * [GLCFS 50-day file transfer](https://github.com/glos/Documentation/wiki/GLCFS-%2250-day%22-file-transfer)
 
-### Application documentation (current)
+### Application documentation (current, see below for archive apps)
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
 * [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
 * [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
@@ -43,11 +43,6 @@ Emails: dmac@glos.us ; metadata@glos.us
 ### Quality Assurance / Quality Control documentation
 * [GLOS QARTOD Wiki](https://github.com/glos/glos-qartod/wiki)
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
-
-### Application documentation (archive)
-* [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
-* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters-(old))
-* [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
 
 ### Other Websites or Products supported
 * [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
@@ -70,4 +65,10 @@ Emails: dmac@glos.us ; metadata@glos.us
 
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
+
+
+### Application documentation (archive)
+* [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
+* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters-(old))
+* [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
 
