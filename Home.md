@@ -38,10 +38,6 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [GLOS QARTOD Wiki](https://github.com/glos/glos-qartod/wiki)
 * [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
 
-### IOOS / RICE Support
-* [GLOS IOOS Certification Documentation](https://www.glos.us/ioos-certification/)
-* [Asset Inventory (2018)](https://drive.google.com/open?id=16A45ntx1snPutQK4x5qWVqsrUITM99Tc)
-
 ### Application documentation (archive)
 * [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
 * [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters-(old))
@@ -56,8 +52,11 @@ Emails: dmac@glos.us ; metadata@glos.us
 * Updated Alerts
 
 **Planning**
-* [GLOS IOOS Certification](https://www.glos.us/ioos-certification/) - links to many documents that support the GLOS Certification process
 * [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
+
+**IOOS / RICE Support**
+* [GLOS IOOS Certification Documentation](https://www.glos.us/ioos-certification/) - links to many documents that support the GLOS Certification process
+* [Asset Inventory (2018)](https://drive.google.com/open?id=16A45ntx1snPutQK4x5qWVqsrUITM99Tc)
 
 **Processes**
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
