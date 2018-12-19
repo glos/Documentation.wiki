@@ -6,7 +6,7 @@ _The following items are currently supported by the GLOS DMAC team._
 Emails: dmac@glos.us ; metadata@glos.us
 
 * [github repositories](https://github.com/glos)
-* [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
+* [Google Drive](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing) - document storage folder for DMAC
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 * [Data Dictionary](https://github.com/glos/docs/wiki/Dictionary_Ingested)
 
@@ -17,7 +17,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 ### Server documentation
 * [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) edited by RPS Nov.2016 - This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
 
-* Old for reference only - see above document for current [Configuration (GLC/RPS)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing)
+* Old for reference only (see above document for current) [Configuration (GLC/RPS)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing)
 
 ### Backend documentation
 * [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's (Revised Feb. 2018)
