@@ -9,6 +9,8 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [Google Drive (document storage folder for DMAC)](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing)
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
 
+* [Data Dictionary](https://github.com/glos/docs/wiki/Dictionary_Ingested)
+
 ### Server documentation
 * [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) edited by RPS Nov.2016 - This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
 
@@ -61,8 +63,6 @@ Emails: dmac@glos.us ; metadata@glos.us
 **Processes**
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
-**Other**
-* [Data Dictionary](https://github.com/glos/docs/wiki/Dictionary_Ingested)
 
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
