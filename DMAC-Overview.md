@@ -2,28 +2,30 @@ General overview
 
 [insert narrative here]
 
-### Ingestion
+## Ingestion [narrative]
 
 * GLERL models narrative
-# Data and script file locations
-# Buoys/other NRT
-Great Lakes water levels
-MTRI remote sensing products
-NOAA Lake Erie HABs forecast images
-Canadian water levels
-Management/Storage
-Overview
-Data file locations
-OBS DB
-TDS
-52N SOS
-Excretion
-Overview
-IOOS services
-TDS
-ERDDAP
-WAF (RPS)
-ncSOS
-52N SOS 
-NCEI submittal
-Other
+* Data and script file locations
+* Buoys/other NRT
+* Great Lakes water levels
+* MTRI remote sensing products
+* NOAA Lake Erie HABs forecast images
+* Canadian water levels
+
+## Management/Storage [narrative]
+* Data file locations
+* OBS DB
+* TDS
+* 52N SOS
+
+## Excretion [narrative]
+* IOOS services
+* TDS
+* ERDDAP
+* WAF (RPS)
+* ncSOS
+* 52N SOS 
+* NCEI submittal
+* Other
+
+## Products (see main wiki page for product support details)
