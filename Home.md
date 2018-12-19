@@ -58,6 +58,9 @@ Emails: dmac@glos.us ; metadata@glos.us
 **Processes**
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
+**Data Dictionary**
+* 
+
 ### Password locker
 * [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
 
