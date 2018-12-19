@@ -26,7 +26,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [GLCFS 50-day file transfer](https://github.com/glos/Documentation/wiki/GLCFS-%2250-day%22-file-transfer)
 
 ### Application documentation 
-(current, see bottom of page for archive apps)
+_(current, see bottom of page for archive apps)_
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
 * [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
 * [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
