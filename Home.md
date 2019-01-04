@@ -8,13 +8,4 @@ _The following items are currently supported by the GLOS DMAC team._
 * [[Application documentation (current)|Application Documentation]] > links to all currently supported GLOS applications (e.g., Data Portal, Boater's View, etc.)
 * [[Quality Assurance / Quality Control documentation|QA QC]] > links to relevant QARTOD and other quality documents
 * [[Planning Documents|Process and Planning Documentation]] > links to planning documents, IOOS Certification, future projects
-
-
-
-
-
-### Application documentation (archive)
-* [Alerts (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/Alerts)
-* [Boater's Tool (old) (RPS)](https://github.com/glos/Documentation/wiki/Boaters-(old))
-* [HECWFS (old) (LimnoTech)](https://github.com/glos/Documentation/wiki/HECWFS)
-
+* [[ARCHIVE|Archive Applications]] > links to old, no-longer-supported application documentation
