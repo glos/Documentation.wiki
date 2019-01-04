@@ -8,8 +8,12 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [github repositories](https://github.com/glos)
 * [Google Drive](https://drive.google.com/drive/folders/0B7pJZVmOuWvzZU9EUXZLazkzalU?usp=sharing) - document storage folder for DMAC
 * [Google Analytics](https://github.com/glos/Documentation/wiki/Google-Analytics)
-* [Data Dictionary]
+* Data Dictionary
 ** Ingested (https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
+* [[Dictionary for Data presented in DMAC|Dictionary_Overview]]
+  * [[Ingested|Dictionary_Ingested]]
+  * [[Gathered on-the-fly (NDBC, etc.)|Dictionary_on_the_fly]]
+  * [[Other|Dictionary_other]]
 
 ### Overview
 * [Data Management Flow (diagram)](https://drive.google.com/file/d/1ZyeVmNzR5egbREF4zkyKNWC9GF0U8KKH/view?usp=sharing)
