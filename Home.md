@@ -16,6 +16,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 ### Overview
 * [Data Management Flow (diagram)](https://drive.google.com/file/d/1ZyeVmNzR5egbREF4zkyKNWC9GF0U8KKH/view?usp=sharing)
 * [Overview page](https://github.com/glos/Documentation/wiki/DMAC-Overview)
+* [GLOS Technology Stack](http://www.glos.us/wp-content/uploads/2018/08/GLOS_Technology_20160420.pdf)
 
 ### Server documentation
 * [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) edited by RPS June 2017 - This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
