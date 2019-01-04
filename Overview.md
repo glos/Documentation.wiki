@@ -6,7 +6,7 @@
   * [[Principles of Operation|DMAC-03-PoOP]]
 * [GLOS Technology Stack](http://www.glos.us/wp-content/uploads/2018/08/GLOS_Technology_20160420.pdf)
 
-####Data Types
+#### Data Types
 * Ingested
   * Overview, including key activities
   * GLERL models
