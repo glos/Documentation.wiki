@@ -14,7 +14,7 @@ See also: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoN
 
 ### Links
 * [GeoNetwork 2.10](http://data.glos.us/metadata)
-* [GeoNetwork help page](data.glos.us/metadata/srv/eng/help) - includes help on how to search GN but also definitions and assistance for users on filling out the metadata form
+* [GeoNetwork help page](http://data.glos.us/metadata/srv/eng/help) - includes help on how to search GN but also definitions and assistance for users on filling out the metadata form
 * [Metadata Registration Form (2018)](http://www.glos.us/wp-content/uploads/2018/01/GLOS-METADATA-FORM.pdf)
 
 ### Extras
