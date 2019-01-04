@@ -2,31 +2,15 @@ Welcome to the GLOS Documentation wiki!
 Emails: dmac@glos.us ; metadata@glos.us
 _The following items are currently supported by the GLOS DMAC team._
 
-* [[Support|Support]] > Links to github repos, google drive, google analytics, data dictionaries
-* [[Overview|Overview]] > Links to data flow, general overview documents including hardware and principles of operation
-* [[Server and backend documentation|Server Documentation]] > Links to master configuration document for the server and backend document including PI Cookbook, buoy support, NetCDF generation, GLCFS.
+* [[Support|Support]] > links to github repos, google drive, google analytics, data dictionaries
+* [[Overview|Overview]] > links to data flow, general overview documents including hardware and principles of operation
+* [[Server and backend documentation|Server Documentation]] > links to master configuration document for the server and backend document including PI Cookbook, buoy support, NetCDF generation, GLCFS.
 * [[Application documentation (current)|Application Documentation]] > links to all currently supported GLOS applications (e.g., Data Portal, Boater's View, etc.)
 * [[Quality Assurance / Quality Control documentation|QA QC]] > links to relevant QARTOD and other quality documents
+* [[Planning Documents|Process and Planning Documentation]] > links to planning documents, IOOS Certification, future projects
 
 
 
-### Process and Planning documentation
-**Future Applications**
-* Updated Alerts
-
-**Planning**
-* [DRAFT DMAC Strategic Plan Aug. 2016](https://docs.google.com/document/d/1vXK7-kyHO_JqNUgVHglbFZrzURUO1jOFlMucdB5e7yQ/edit#)
-
-**IOOS / RICE Support**
-* [GLOS IOOS Certification Documentation](https://www.glos.us/ioos-certification/) - links to many documents that support the GLOS Certification process
-* [IOOS RICE Asset Inventory (2018)](https://drive.google.com/open?id=16A45ntx1snPutQK4x5qWVqsrUITM99Tc)
-
-**Processes**
-* [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
-
-
-### Password locker
-* [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
 
 
 ### Application documentation (archive)
