@@ -4,3 +4,5 @@ Documents data sources, data types, formats, physical locations, data provider, 
   * [[Ingested|Dictionary_Ingested]]
   * [[Gathered on-the-fly (NDBC, etc.)|Dictionary_on_the_fly]]
   * [[Other|Dictionary_other]]
+
+See also [[Metadata|Metadata]] page.
