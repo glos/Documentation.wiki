@@ -2,19 +2,13 @@ Welcome to the GLOS Documentation wiki!
 
 _The following items are currently supported by the GLOS DMAC team._
 
-### [[Support|Support]]
+## [[Support|Support]]
 Links to github repos, google drive, google analytics, data dictionaries
 
 Emails: dmac@glos.us ; metadata@glos.us
 
-### Overview
-* [Data Management Flow (diagram)](https://drive.google.com/file/d/1ZyeVmNzR5egbREF4zkyKNWC9GF0U8KKH/view?usp=sharing)
-* DMAC General Overview Documents
-  * [GLOS Certification Overview](http://www.glos.us/wp-content/uploads/2018/08/GLOS_Overview_20160427.pdf)
-  * [[DMAC Overview|DMAC-01---Overview]]
-  * [[Hardware|DMAC-02---Hardware]]
-  * [[Principles of Operation|DMAC-03-PoOP]]
-* [GLOS Technology Stack](http://www.glos.us/wp-content/uploads/2018/08/GLOS_Technology_20160420.pdf)
+## Overview
+Links to data flow, general overview documents including hardware and principles of operation
 
 ### Server documentation
 * [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) edited by RPS June 2017 - This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
