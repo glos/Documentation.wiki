@@ -11,7 +11,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 * [Data Dictionary](https://github.com/glos/docs/wiki/Dictionary_Ingested)
 
 ### Overview
-* [Data Management Flow](https://drive.google.com/file/d/1ZyeVmNzR5egbREF4zkyKNWC9GF0U8KKH/view?usp=sharing)
+* [Data Management Flow (diagram)](https://drive.google.com/file/d/1ZyeVmNzR5egbREF4zkyKNWC9GF0U8KKH/view?usp=sharing)
 * [Overview page](https://github.com/glos/Documentation/wiki/DMAC-Overview)
 
 ### Server documentation
