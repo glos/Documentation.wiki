@@ -11,4 +11,4 @@
 * [Metadata](https://github.com/glos/Documentation/wiki/Metadata)
 
 #### Password locker
-* [LastPass](https://github.com/glos/Documentation/wiki/LastPass)
+* [KeePass](https://github.com/glos/Documentation/wiki/LastPass)
