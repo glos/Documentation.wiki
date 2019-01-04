@@ -6,3 +6,34 @@ Documents data sources, data types, formats, physical locations, data provider, 
   * [[Other|Dictionary_other]]
 
 _See also [[Metadata|Metadata]] page._
+
+#### Data Types
+* Ingested
+  * Overview, including key activities
+  * GLERL models
+  * Narrative
+  * Data and script file locations
+  * Buoys/other NRT
+  * Great Lakes water levels
+  * MTRI remote sensing products
+  * NOAA Lake Erie HABs forecast images
+  * Canadian water levels
+
+* Management Storage
+  * Overview
+  * Data file locations
+  * Obs DB
+  * TDS
+  * 52N SOS
+
+* Excretion
+  * Overview
+  * IOOS services
+  * TDS
+  * ERDDAP
+  * WAF (RPS)
+  * ncSOS
+  * 52N SOS
+  * NCEI submittal
+
+_See also [[Applications|Application-Documentation]]_
