@@ -9,6 +9,8 @@
 * [HEC (Huron-Erie Corridor) Spill Viewer (RPS)]
 * [Maumee River Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
 * [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
+
+#### Web Services
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
   * Thredds
   * GetCaps
