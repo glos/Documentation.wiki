@@ -5,24 +5,7 @@ _The following items are currently supported by the GLOS DMAC team._
 * [[Support|Support]] > Links to github repos, google drive, google analytics, data dictionaries
 * [[Overview|Overview]] > Links to data flow, general overview documents including hardware and principles of operation
 * [[Server and backend documentation|Server Documentation]] > Links to master configuration document for the server and backend document including PI Cookbook, buoy support, NetCDF generation, GLCFS.
-
-
-
-### Application documentation 
-_(current, see bottom of page for archive apps)_
-* [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
-* [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
-* [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
-* [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
-* [GLBuoys - Great Lakes Buoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
-* [HABs Portal (RPS)](https://github.com/glos/Documentation/wiki/HABs)
-* [HEC (Huron-Erie Corridor) Spill Viewer (RPS)]
-* [Maumee River Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
-* [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
-* [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
-  * Thredds
-  * GetCaps
-  * IOOS Catalog
+* [[Application documentation (current)|Application Documentation]] > links to all currently supported GLOS applications (e.g., Data Portal, Boater's View, etc.)
 
 ### Quality Assurance / Quality Control documentation
 * [GLOS QARTOD Wiki](https://github.com/glos/glos-qartod/wiki)
