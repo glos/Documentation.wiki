@@ -21,5 +21,5 @@ See also: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoN
 * [ISO 19115 "Geographic information--Metadata", 2003-05-01](https://drive.google.com/file/d/0B-PEAsy-rUDIWG1LV0ZZRGVmdUU/edit?usp=sharing)
 * [Metadata Workflow and Process Analysis](https://drive.google.com/file/d/0B-PEAsy-rUDIV1hubEtQRDdNUFU/edit?usp=sharing)
 * [Metadata Standards Comparison Detail (Dublin Core, ISO19115, GeoNetwork, GLOS)](https://drive.google.com/file/d/0B-PEAsy-rUDIRFZ6THBfVXZvVUk/edit?usp=sharing)
-* [Metadata Standards Comparison Simplified](https://drive.google.com/file/d/0B-PEAsy-rUDIc0EzVHhpTkhiQU0/edit?usp=sharing)
-* [Metadata Process Presentation](https://drive.google.com/file/d/0B-PEAsy-rUDIQ3hZSWFxcXo2ZU0/edit?usp=sharing)
+* [Metadata Standards Comparison Simplified](https://drive.google.com/open?id=19_K6OBiFsrKeCvNzwg2vVZgmxYE_gPtT)
+* [Metadata Process Presentation](https://drive.google.com/open?id=1BQ4Eeg3YcDIjTN7FUq3KSf4raBsVdVLc)
