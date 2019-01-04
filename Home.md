@@ -12,3 +12,4 @@ _The following items are currently supported by the GLOS DMAC team._
 * [[Quality Assurance / Quality Control documentation|QA QC]] > links to relevant QARTOD and other quality documents
 * [[Planning Documents|Process and Planning Documentation]] > links to planning documents, IOOS Certification, future projects
 * [[ARCHIVE|Archive Applications]] > links to old, no-longer-supported application documentation
+* [[FAQs|FAQs]] > list of possible questions (and answers)
