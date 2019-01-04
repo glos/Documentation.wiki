@@ -1,4 +1,4 @@
-#### Current applications (see also: archive)
+#### Current applications (see also: [[Archive|Archive documentation]])
 
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
 * [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
