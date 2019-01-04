@@ -6,7 +6,7 @@ _The following items are currently supported by the GLOS DMAC team._
 
 * [[Support|Support]] > links to github repos, google drive, google analytics
 * [[Overview|Overview]] > links to data flow, general overview documents including hardware and principles of operation
-* [[Data Dictionary|Data Dictionaries]] > links and narrative on the various data supported 
+* [[Data Dictionary|Data Dictionaries]] > links and narrative on the various data and data types supported 
 * [[Server and backend documentation|Server and Backend Documentation]] > links to master configuration document for the server and backend documents including PI Cookbook, buoy support, NetCDF generation, GLCFS.
 * [[Application documentation (current)|Application Documentation]] > links to all currently supported GLOS applications (e.g., Data Portal, Boater's View, etc.)
 * [[Quality Assurance / Quality Control documentation|QA QC]] > links to relevant QARTOD and other quality documents
