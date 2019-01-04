@@ -1,15 +1,10 @@
 Welcome to the GLOS Documentation wiki!
-
+Emails: dmac@glos.us ; metadata@glos.us
 _The following items are currently supported by the GLOS DMAC team._
 
-* [[Support|Support]] Links to github repos, google drive, google analytics, data dictionaries
-
-Emails: dmac@glos.us ; metadata@glos.us
-
-* [[Overview|Overview]] Links to data flow, general overview documents including hardware and principles of operation
-
-### Server documentation
-* [Annotated Master GLOS Documentation](https://drive.google.com/file/d/0B7pJZVmOuWvzTW50T2pTLWNNNlk/view?usp=sharing) edited by RPS June 2017 - This document describes the significant hardware and software components of the GLOS server stack that supports general web services (http: protocol) as well as DMAC infrastructure services.
+* [[Support|Support]] > Links to github repos, google drive, google analytics, data dictionaries
+* [[Overview|Overview]] > Links to data flow, general overview documents including hardware and principles of operation
+* [[Server documentation|Server Documentation]] > links to master configuration document for the server
 
 * Old for reference only (see above document for current) [Configuration (GLC/RPS)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing)
 
