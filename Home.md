@@ -2,7 +2,7 @@ Welcome to the GLOS Documentation wiki!
 
 _The following items are currently supported by the GLOS DMAC team._
 
-### Support
+### [[Support|Support]]
 Links to github repos, google drive, google analytics, data dictionaries
 Emails: dmac@glos.us ; metadata@glos.us
 
