@@ -8,9 +8,7 @@ _The following items are currently supported by the GLOS DMAC team._
 * [[Application documentation (current)|Application Documentation]] > links to all currently supported GLOS applications (e.g., Data Portal, Boater's View, etc.)
 * [[Quality Assurance / Quality Control documentation|QA QC]] > links to relevant QARTOD and other quality documents
 
-### Other Websites or Products supported
-* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
-* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/Coordinating-Committee)
+
 
 ### Process and Planning documentation
 **Future Applications**
