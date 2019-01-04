@@ -6,10 +6,7 @@ _The following items are currently supported by the GLOS DMAC team._
 * [[Overview|Overview]] > Links to data flow, general overview documents including hardware and principles of operation
 * [[Server and backend documentation|Server Documentation]] > Links to master configuration document for the server and backend document including PI Cookbook, buoy support, NetCDF generation, GLCFS.
 * [[Application documentation (current)|Application Documentation]] > links to all currently supported GLOS applications (e.g., Data Portal, Boater's View, etc.)
-
-### Quality Assurance / Quality Control documentation
-* [GLOS QARTOD Wiki](https://github.com/glos/glos-qartod/wiki)
-* [GLENIJC](https://drive.google.com/open?id=0B7pJZVmOuWvzWUhuNDF4djBkeDA)
+* [[Quality Assurance / Quality Control documentation}QA QC]] > links to relevant QARTOD and other quality documents
 
 ### Other Websites or Products supported
 * [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
