@@ -1,4 +1,4 @@
-Current applications (see also: archive)
+#### Current applications (see also: archive)
 
 * [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
 * [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
@@ -13,3 +13,7 @@ Current applications (see also: archive)
   * Thredds
   * GetCaps
   * IOOS Catalog
+
+#### Other Websites or Products supported
+* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
+* [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/Coordinating-Committee)
