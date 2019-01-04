@@ -1,4 +1,4 @@
-#### Dictionaries for Data presented in DMAC
+#### Data Dictionaries
 
 Documents data sources, data types, formats, physical locations, data provider, and other relevant information for a number of different types of data handled with the DMAC.
   * [[Ingested|Dictionary_Ingested]]
