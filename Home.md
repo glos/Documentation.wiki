@@ -15,7 +15,7 @@ Emails: dmac@glos.us ; metadata@glos.us
 
 ### Overview
 * [Data Management Flow (diagram)](https://drive.google.com/file/d/1ZyeVmNzR5egbREF4zkyKNWC9GF0U8KKH/view?usp=sharing)
-* [Overview page](https://github.com/glos/Documentation/wiki/DMAC-Overview)
+* [DMAC Overview](http://www.glos.us/wp-content/uploads/2018/08/GLOS_Overview_20160427.pdf)
 * [GLOS Technology Stack](http://www.glos.us/wp-content/uploads/2018/08/GLOS_Technology_20160420.pdf)
 
 ### Server documentation
