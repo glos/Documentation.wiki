@@ -4,15 +4,9 @@ _The following items are currently supported by the GLOS DMAC team._
 
 * [[Support|Support]] > Links to github repos, google drive, google analytics, data dictionaries
 * [[Overview|Overview]] > Links to data flow, general overview documents including hardware and principles of operation
-* [[Server documentation|Server Documentation]] > links to master configuration document for the server
+* [[Server and backend documentation|Server Documentation]] > Links to master configuration document for the server and backend document including PI Cookbook, buoy support, NetCDF generation, GLCFS.
 
-* Old for reference only (see above document for current) [Configuration (GLC/RPS)](https://drive.google.com/file/d/0B7pJZVmOuWvzU0FUZERyUGZhcjg/edit?usp=sharing)
 
-### Backend documentation
-* [Cookbook](https://github.com/glos/Documentation/wiki/Cookbook) - Data Enrollment Guide for PI's (Revised Feb. 2018)
-* [Adding New Buoys or Stations](https://github.com/glos/Documentation/wiki/Adding-New-Buoys-or-Stations)
-* NODC NetCDF generation (GLC)
-* [GLCFS 50-day file transfer](https://github.com/glos/Documentation/wiki/GLCFS-%2250-day%22-file-transfer)
 
 ### Application documentation 
 _(current, see bottom of page for archive apps)_
