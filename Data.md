@@ -33,6 +33,6 @@ _See also [[Metadata|Metadata]] page._
   * WAF (RPS)
   * ncSOS
   * 52N SOS
-  * NCEI submittal
+  * [NCEI submittal](https://github.com/glos/Documentation/wiki/NODC-NetCDF)
 
 _See also [[Applications|Application-Documentation]]_
