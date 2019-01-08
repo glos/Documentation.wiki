@@ -1,7 +1,7 @@
 #### Current applications (see also: [[Archive|ARCHIVE-Applications]])
 
-* [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
 * [Data Portal (RPS OceansMap/LimnoTech GeoNetwork)](https://github.com/glos/Documentation/wiki/Data-Portal-(myGLOS) )
+* [Boater's View (RPS OceansMap)](https://github.com/glos/Documentation/wiki/BoatersView)
 * [GeoNetwork (LimnoTech)](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [GLBuoys - Great Lakes Buoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
