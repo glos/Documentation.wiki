@@ -9,7 +9,7 @@ _See also [[Metadata|Metadata]] page._
 
 #### Data Types
 * Ingested
-  * Overview, including key activities
+  * [Overview, including key activities](https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
   * GLERL models
   * Narrative
   * Data and script file locations
