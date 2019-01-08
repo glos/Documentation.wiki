@@ -2,7 +2,7 @@ GLOS has also deployed an instance of the IOOS-compliant 52 N SOS server for ing
 
 * Data Types, QA/QC, Metadata
 
-  Same as [OBS DB](.
+  Same as [OBS DB](https://github.com/glos/Documentation/wiki/ObsDB).
 
 * Management 
 
