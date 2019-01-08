@@ -3,12 +3,12 @@ THREDDS is used at GLOS to provide data streaming services against numeric model
 Due to the large amount of data it serves and its caching mechanism implementation, THREDDS is generally memory-bound. A dedicated virtual machine with 24 GB memory running CentOS 6 was therefore configured to host solely the GLOS THREDDS instance. The datasets exposed to THREDDS are stored on a disk array with open access to this virtual machine through NFS on a gigabit LAN network switch. At the application level, Tomcat 7 with Oracle JRE 1.7 was installed and certain optimizations were done at Tomcat level, such as activating the Tomcat Native APR library to boost performance, and configuring the jsvc daemon/watchdog for better control and reliability.
 
 Tomcat 7, as the JEE server, only listens to tcp/80 on the localhost. Nginx was implemented as a reverse proxy server in front of Tomcat. With its asynchronous I/O capacity, nginx offers better performance for proxy purposes. Here is a snippet of the configuration in nginx for the THREDDS proxy:
-location ~^/thredds/* {
- proxy_set_header X-Real-IP $remote_addr;
- proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
- proxy_set_header Host $host;
- proxy_pass http://localhost:8080;
- } 
+`location ~^/thredds/* {`
+ `proxy_set_header X-Real-IP $remote_addr;`
+ `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`
+ `proxy_set_header Host $host;`
+ `proxy_pass http://localhost:8080;`
+ `} `
 
 The THREDDS dataset inventory catalog (catalog.xml) contains the master configuration files for datasets that are served on THREDDS. This file serves as an index so that each entry in catalog.xml provides a virtual directory of available data and its associated metadata. It then points to a sub-catalog which is a different xml file that implements the configuration for that particular dataset. 
 
