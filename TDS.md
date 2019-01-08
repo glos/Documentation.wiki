@@ -8,11 +8,11 @@ There are five different data sources feeding data into the GLOS THREDDS catalog
 * HABs Sensors. Observations from a subset of the near real-time sensors streaming into the OBS DB are streamed in turn into netCDF files stored in the THREDDS catalog. These files drive the initial version of the GLOS Western Lake Erie Basin HABs Viewer, a rapidly-deployed specialized portal that is architected around netCDF data. Data parameters are the same as for OBS DB.
 * Manually curated datasets. A number of datasets have been added to the THREDDS catalog manually, including thermistor data downloaded seasonally from selected MTRI platforms; water quality and meteorological data from Ranger III, a vessel of opportunity; etc.
 
-Archiving
+**Archiving**
   
   GLOS does not currently archive any files in the THREDDS catalog, as all datasets are replicates of datasets maintained by the data providers – with the exception of the manually curated datasets. GLOS anticipates adding – where applicable and acceptable to NCEI – all current manually curated datasets to the NCEI archive by December 31, 2016. GLOS will also plan to add all such future datasets – where applicable and acceptable to NCEI – to the NCEI archive on an ongoing basis.
 
-Backups
+**Backups**
 
   The THREDDS catalog is backed up onsite weekly to a removable HDD.
 Data Sharing. Data in the THREDDS catalog can be accessed through any TDS service, including OPeNDAP, WMS, WCS, and ncISO (WCS and ncISO are not depicted in Figure 1).
