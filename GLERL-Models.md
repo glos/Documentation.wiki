@@ -11,3 +11,6 @@ Sigma value for each node; Time as UTC in seconds since 1/1/1070; Height above m
   * GLCFS models are also available in the [GLOS Data Portal](https://portal.glos.us)
 
 * HECWFS - Huron to Erie Connecting Waterways Forecasting (FVCOM)
+
+  * HECWFS Contaminant Spill Scenarios:
+    * Contaminant spill scenarios were simulated along the Lake St. Clair and Detroit River parts of the Huron-Erie Corridor (HEC) based on the NOAA-operated Huron to Erie Connecting Waterways Forecasting System (HECWFS), combined with a computational Lagrangian particle transport model. Within the model, tracer particles were released continuously over a one-year modeling period at an upstream location, and the particle trajectories were examined to calculate statistics for travel times to receptors of interest (public beaches and drinking water intakes) as well as the probability of a spill at a particular location affecting the receptors. 
