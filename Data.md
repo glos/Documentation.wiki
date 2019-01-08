@@ -10,11 +10,11 @@ _See also [[Metadata|Metadata]] page._
 #### Data Types
 * Ingested
   * [Overview, including key activities](https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
-  * [Modeled Datasets](https://github.com/glos/Documentation/wiki/Modeled-Datasets)
   * [Data and script file locations](https://github.com/glos/glos_server_script)
+  * [Modeled Datasets](https://github.com/glos/Documentation/wiki/Modeled-Datasets)
   * Buoys/other NRT
   * Great Lakes water levels
-  * MTRI remote sensing products
+  * MTRI remote sensing products (satellite datasets)
   * NOAA Lake Erie HABs forecast images
   * Canadian water levels
 
