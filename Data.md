@@ -11,7 +11,6 @@ _See also [[Metadata|Metadata]] page._
 * Ingested
   * [Overview, including key activities](https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
   * GLERL models
-  * Narrative
   * Data and script file locations
   * Buoys/other NRT
   * Great Lakes water levels
