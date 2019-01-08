@@ -10,7 +10,7 @@ _See also [[Metadata|Metadata]] page._
 #### Data Types
 * Ingested
   * [Overview, including key activities](https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
-  * GLERL models
+  * [Modeled Datasets](https://github.com/glos/Documentation/wiki/Modeled-Datasets)
   * [Data and script file locations](https://github.com/glos/glos_server_script)
   * Buoys/other NRT
   * Great Lakes water levels
