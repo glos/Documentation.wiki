@@ -15,5 +15,4 @@
 Links to Thredds (TDS), SOS GetCaps, IOOS Catalog, Portal
 
 #### Other Websites or Products supported
-* [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
 * [Great Lakes Coordinating Committee (LimnoTech)](https://github.com/glos/Documentation/wiki/Coordinating-Committee)
