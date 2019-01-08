@@ -40,4 +40,3 @@ The current QC modules perform the following simple validation checks:
   The OBS DB is backed up weekly to an external, portable hard drive.
 Archiving. All non-federally owned near real-time data in the OBS DB are archived to NCEI in netCDF format. Additional details are available in the accompanying NODC Submission Information Form for GLOS initialized 8/24/2015. 
 Data Access: Sensor data in the OBS DB are exposed for discovery, query and access through a JSON service implemented via Java servlet.
-Deprecation. GLOS is transitioning away from the OBS DB towards 52N SOS and anticipates decommissioning of this data store and associated processes by December 31, 2017.
