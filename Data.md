@@ -11,7 +11,7 @@ _See also [[Metadata|Metadata]] page._
 * Ingested
   * [Overview, including key activities](https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
   * GLERL models
-  * Data and script file locations
+  * [Data and script file locations](https://github.com/glos/glos_server_script)
   * Buoys/other NRT
   * Great Lakes water levels
   * MTRI remote sensing products
