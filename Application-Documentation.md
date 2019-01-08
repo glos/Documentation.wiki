@@ -10,11 +10,9 @@
 * [Maumee River Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
 * [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
 
-#### Web Services
+#### Web Services 
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
-  * [Thredds](http://tds.glos.us/thredds/catalog.html)
-  * [GetCaps](http://sos.glos.us/52n/sos/kvp?service=SOS&request=GetCapabilities&acceptVersions=1.0.0)
-  * [IOOS Catalog](https://data.ioos.us/dataset?q=glos)
+Links to Thredds (TDS), SOS GetCaps, IOOS Catalog, Portal
 
 #### Other Websites or Products supported
 * [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
