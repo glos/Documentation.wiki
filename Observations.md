@@ -2,7 +2,7 @@
 
 GLOS obtains near-realtime data from data providers (PIs) as XML files either through FTP pushes to our data store or in some cases we will extract or scrape data from the provider site.
 
-* Buoy and fixed station observational data is made available
+* Buoy and fixed station (e.g., HABs sondes, meteorological stations) observational data is made available
   * in our [TDS](http://tds.glos.us/thredds/buoys/glos_buoys.html) repository in .nc format.  Submissions are also submitted to the [NOAA National Centers for Environmental Information (NCEI)](https://www.ngdc.noaa.gov/).  We also retain QC test files on TDS.
   * in our Observations (Obs) database (SQL)
   * to end users via our [GLOS Data Portal](https://portal.glos.us)
