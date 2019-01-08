@@ -87,24 +87,24 @@ Dynamic datasets, on the other hand, are served using Feature Collection, which 
 
 Other than the elements for describing the dataset, the catalog file also contains the components to depict the metadata associated with the dataset. This information is not only displayed on the THREDDS web page, but can be retrieved through the ncISO metadata service as well. The metadata section is usually defined under the dataset tag:
 
-``<metadata inherited="true">``
- ``<serviceName>all</serviceName>``
- ``<keyword vocabulary="GCMD Science Keywords">GLOS, GLCFS, Nowcast, Great Lakes</keyword>``
- ``<date type="created">2012-01-01</date>``
- ``<date type="modified">2012-01-01</date>``
- ``<date type="issued">2012-01-01</date>``
- ``<creator>``
- ``<name vocabulary="DIF">Dr. Dave Schwab</name>``
- ``<contact url="http://www.glerl.noaa.gov/" email="david.schwab@noaa.gov"/>``
- ``</creator>``
- ``<publisher>``
- ``<name>GLOS DMAC</name>``
- ``<contact url="http://glos.us" email="dmac@glos.us"/>``
- ``</publisher>``
- ``<documentation type="rights">No usage restrictions</documentation>``
- ``<documentation xlink:href="http://www.glerl.noaa.gov/res/glcfs/" xlink:title="Great Lakes Coastal Forecasting System"/>``
- ``<documentation type="Summary"> Great Lakes Coastal Forecasting System</documentation>``
- ``<documentation type="Disclaimer"> NOAA GLERL is providing this data "as is," and NOAA GLERL and`
+`<metadata inherited="true">`
+ `<serviceName>all</serviceName>`
+ `<keyword vocabulary="GCMD Science Keywords">GLOS, GLCFS, Nowcast, Great Lakes</keyword>`
+ `<date type="created">2012-01-01</date>`
+ `<date type="modified">2012-01-01</date>`
+ `<date type="issued">2012-01-01</date>`
+ `<creator>`
+ `<name vocabulary="DIF">Dr. Dave Schwab</name>`
+ `<contact url="http://www.glerl.noaa.gov/" email="david.schwab@noaa.gov"/>`
+ `</creator>`
+ `<publisher>`
+ `<name>GLOS DMAC</name>`
+ `<contact url="http://glos.us" email="dmac@glos.us"/>`
+ `</publisher>`
+ `<documentation type="rights">No usage restrictions</documentation>`
+ `<documentation xlink:href="http://www.glerl.noaa.gov/res/glcfs/" xlink:title="Great Lakes Coastal Forecasting System"/>`
+ `<documentation type="Summary"> Great Lakes Coastal Forecasting System</documentation>`
+ `<documentation type="Disclaimer"> NOAA GLERL is providing this data "as is," and NOAA GLERL and`
  `its partners cannot be held responsible, nor assume any liability for any damages caused by`
  `inaccuracies in this data or documentation, or as a result of the failure of the data or`
  `software to function in a particular manner. NOAA GLERL and its partners make no warranty,`
@@ -118,5 +118,6 @@ Other than the elements for describing the dataset, the catalog file also contai
  `<contributor role="producer">GLERL</contributor>`
  `<property name="viewer" value="http://data.glos.us/portal/, GLOS Data Portal" />`
  `</metadata>`
+
 
 GLOS currently offers multiple web services through THREDDS: OPeNDAP, WMS, NCML, UDDC and ncISO. With these provided services, users can efficiently conduct data discovery and data retrieval in an automatic means.
