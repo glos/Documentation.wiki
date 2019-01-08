@@ -26,7 +26,7 @@ _See also [[Metadata|Metadata]] page._
   * [52N SOS](https://github.com/glos/Documentation/wiki/52N-SOS)
 
 * Excretion
-  * Overview
+  * [Overview](https://github.com/glos/Documentation/wiki/Data-Services-Overview)
   * IOOS services
   * TDS
   * ERDDAP
