@@ -12,7 +12,7 @@
 
 #### Web Services
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
-  * Thredds
+  * [Thredds](http://tds.glos.us/thredds/catalog.html)
   * GetCaps
   * IOOS Catalog
 
