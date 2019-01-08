@@ -1,4 +1,4 @@
-Adding new buoys or stations:
+Adding new buoys or stations (see below for ObsDB procedure):
 1) Have user fill in metadata form and submit to [mailto:metadata@glos.us ](mailto:metadata@glos.us )
    * Form is at > [GLOS Metadata Form](http://www.glos.us/wp-content/uploads/2018/01/GLOS-METADATA-FORM.pdf)
    * Help is on GeoNetwork at > [GeoNetwork Help](http://data.glos.us/metadata/srv/eng/help#4)
