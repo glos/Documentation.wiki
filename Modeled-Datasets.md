@@ -22,7 +22,3 @@ Sigma value for each node; Time as UTC in seconds since 1/1/1070; Height above m
 #### SLRFVM - Upper St. Lawrence River
   Nowcast and Forecast Aggregations from SLRFVM - Upper St. Lawrence River (FVCOM) run out of GLERL. This data is historical (up to 2015).
   * [SLRFVM TDS](http://tds.glos.us/thredds/slrfvm/slrfvm.html)
-
-#### In-situ Water Temperature
-  MTRI provides annual data from their two Keweenaw thermistor strings (North Keweenaw Waterway and South Keweenaw Waterway)
-  * [In-Situ Water Temperature TDS](http://tds.glos.us/thredds/mtri/water_temp_in_situ.html)
