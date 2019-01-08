@@ -32,7 +32,7 @@ _See also [[Metadata|Metadata]] page._
   * ERDDAP
   * WAF (RPS)
   * ncSOS
-  * 52N SOS
+  * [52N SOS](https://github.com/glos/Documentation/wiki/Data-Services-SOS)
   * [NCEI submittal](https://github.com/glos/Documentation/wiki/NODC-NetCDF)
 
 _See also [[Applications|Application-Documentation]]_
