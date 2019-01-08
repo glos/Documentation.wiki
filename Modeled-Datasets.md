@@ -8,6 +8,7 @@ Sigma value for each node; Time as UTC in seconds since 1/1/1070; Height above m
   * [GLCFS TDS](http://tds.glos.us/thredds/glcfs/glcfs.html)
   * [GLCFS Point Query Tool](http://data.glos.us/glcfs/)
   * GLCFS models are also available in the [GLOS Data Portal](https://portal.glos.us)
+  * _See also: [GLCFS 50-day file transfer](https://github.com/glos/Documentation/wiki/GLCFS-%2250-day%22-file-transfer)_
 
 #### HECWFS - Huron to Erie Connecting Waterways Forecasting (FVCOM)
   The Huron to Erie Connecting Waterways Forecasting System provides predicted forecasts of water levels and currents through the Huron to Erie Corridor. The tool has varying applications, which include guiding spill response, search and rescue, beach health management, drinking water safety, and finding the source of fish kills, among others. Features include: Nowcasts every three hours and forecasts every 12 hours for currents and water level for St. Clair River, Lake St. Clair, and Detroit River. Data is provided through the GLOS Data Portal interface (search for HECWFS).
