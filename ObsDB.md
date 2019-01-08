@@ -33,7 +33,7 @@ The current QC modules perform the following simple validation checks:
 
 * **Metadata**
 
-  GLOS has worked with the data providers to develop ISO 19119/19139-compliant metadata records for each platform. The records are manually curated and stored in the GLOS GeoNetwork metadata catalog.
+  GLOS has worked with the data providers to develop ISO 19119/19139-compliant metadata records for each platform. The records are manually curated and stored in the [GLOS GeoNetwork metadata catalog](http://data.glos.us/metadata).
 
 * **Backups**
 
