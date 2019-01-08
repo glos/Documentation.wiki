@@ -7,7 +7,7 @@ Adding new buoys or stations:
 
    If needed in HABs Portal, create HABs GitHub ticket for RPS to add.   
 
-3) Once the obs database updates are complete (where a link and parameters are complete), LTI Metadata Curator adds to GeoNetwork and provides links to Data Portal.
+3) Once the obs database updates are complete (where a link and parameters are complete), Metadata Curator adds to GeoNetwork and provides links to Data Portal.
 
    (NOTE: There may be special use cases where we need to have RPS create collections and just adding to GN is not a solution.  If that is the case, a separate github ticket should be created, LOE determined, etc.)
 
