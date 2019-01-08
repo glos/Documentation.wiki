@@ -6,7 +6,7 @@
 * [GLATOSWeb (RPS)](https://github.com/glos/Documentation/wiki/GLATOSWeb)
 * [GLBuoys - Great Lakes Buoys (LimnoTech)](https://github.com/glos/Documentation/wiki/GLBuoys)
 * [HABs Portal (RPS)](https://github.com/glos/Documentation/wiki/HABs)
-* [HEC (Huron-Erie Corridor) Spill Viewer (RPS)] content is restricted to authorized viewers
+* [HEC (Huron-Erie Corridor) Spill Viewer (RPS)] - _content is restricted to authorized viewers_
 * [Maumee River Nutrient Tracker (LimnoTech)](https://github.com/glos/Documentation/wiki/Nutrient-Tracker)
 * [Point Query Tool (LimnoTech)](https://github.com/glos/Documentation/wiki/Point-Query-Tool)
 
