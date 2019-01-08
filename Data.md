@@ -21,8 +21,8 @@ _See also [[Metadata|Metadata]] page._
 * Management Storage
   * Overview
   * Data file locations
-  * Obs DB
-  * TDS
+  * [Obs DB](https://github.com/glos/Documentation/wiki/ObsDB)
+  * [TDS/Thredds](https://github.com/glos/Documentation/wiki/TDS)
   * [52N SOS](https://github.com/glos/Documentation/wiki/52N-SOS)
 
 * Excretion
