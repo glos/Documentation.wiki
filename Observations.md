@@ -2,7 +2,7 @@
 
 GLOS obtains near-realtime data from data providers (PIs) as XML files either through FTP pushes to our data store or in some cases we will extract or scrape data from the provider site.
 
-Observations from a subset of the near real-time sensors streaming into the OBS DB are streamed in turn into netCDF files stored in the THREDDS/TDS catalog. These files drive the data in our [GLOS Data Portal](https://portal.glos.us) as well as the initial version of the GLOS Western Lake Erie Basin [HABs Data Portal[(http://habs.glos.us/map/), a rapidly-deployed specialized portal that is architected around netCDF data. 
+Observations from a subset of the near real-time sensors streaming into the [OBS DB](https://github.com/glos/Documentation/wiki/ObsDB) are streamed in turn into netCDF files stored in the THREDDS/TDS catalog. These files drive the data in our [GLOS Data Portal](https://portal.glos.us) as well as the initial version of the GLOS Western Lake Erie Basin [HABs Data Portal[(http://habs.glos.us/map/), a rapidly-deployed specialized portal that is architected around netCDF data. 
 
 * Buoy and fixed station (e.g., HABs sondes, meteorological stations) observational data is made available
   * in our [TDS](http://tds.glos.us/thredds/buoys/glos_buoys.html) repository in .nc format.  Submissions are also submitted to the [NOAA National Centers for Environmental Information (NCEI)](https://www.ngdc.noaa.gov/).  We also retain QC test files on TDS.
