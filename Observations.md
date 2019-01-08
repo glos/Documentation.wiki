@@ -10,6 +10,9 @@ Observations from a subset of the near real-time sensors streaming into the [OBS
   * to end users via our [GLOS Data Portal](https://portal.glos.us)
   * to end users via our [Great Lakes Buoys](https://glbuoys.glos.us/) product
 
+* In-situ Water Temperature
+  MTRI provides annual data from their two Keweenaw thermistor strings (North Keweenaw Waterway and South Keweenaw Waterway). Data is provided on [TDS](http://tds.glos.us/thredds/mtri/water_temp_in_situ.html) and accessible through the [GLOS Data Portal](https://portal.glos.us).
+
 * [IOOS Inventory](https://drive.google.com/open?id=16A45ntx1snPutQK4x5qWVqsrUITM99Tc) - December 2018
 
 * Gliders
