@@ -6,6 +6,7 @@ The Data Portal provides browsing access to near real-time data for _Point Obser
 * [Google Analytics](https://drive.google.com/file/d/0B7pJZVmOuWvzQUl4UFNsa0FPVDg/edit?usp=sharing)
 
 ### Links
-* [GLOS Data Portal access](http://data.glos.us/portal/)
+* [GLOS Data Portal access](https://portal.glos.us)
+* [GeoNetwork](http://data.glos.us/metadata)
 * [github issues tracking](https://github.com/glos/myglos/issues)
 * [Old Observations Explorer](http://data.glos.us/obs/)
