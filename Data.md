@@ -14,7 +14,7 @@ _See also [[Metadata|Metadata]] page._
   * [Buoys/other NRT Observations](https://github.com/glos/Documentation/wiki/Observations)
   * [Modeled Datasets](https://github.com/glos/Documentation/wiki/Modeled-Datasets)
   * [MTRI remote sensing products (satellite datasets)](https://github.com/glos/Documentation/wiki/MTRI-remote-sensing-products-(satellite-datasets))
-  * [Water Levels (Great Lakes & Canadian)]((https://github.com/glos/Documentation/wiki/Water Levels)
+  * [Water Levels (Great Lakes & Canadian)](https://github.com/glos/Documentation/wiki/Water Levels)
   * NOAA Lake Erie HABs forecast images
 
 * Management Storage
