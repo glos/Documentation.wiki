@@ -14,7 +14,7 @@
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
   * [Thredds](http://tds.glos.us/thredds/catalog.html)
   * GetCaps
-  * IOOS Catalog
+  * [IOOS Catalog](https://data.ioos.us/dataset?q=glos)
 
 #### Other Websites or Products supported
 * [GEO-Greatlakes website (LimnoTech)](https://github.com/glos/Documentation/wiki/GEO-GreatLakes)
