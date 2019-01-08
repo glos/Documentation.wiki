@@ -23,7 +23,7 @@ _See also [[Metadata|Metadata]] page._
   * Data file locations
   * Obs DB
   * TDS
-  * 52N SOS
+  * [52N SOS](https://github.com/glos/Documentation/wiki/52N-SOS)
 
 * Excretion
   * Overview
