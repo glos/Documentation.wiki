@@ -13,7 +13,7 @@
 #### Web Services
 * [Web Services](https://github.com/glos/Documentation/wiki/Web-Services)
   * [Thredds](http://tds.glos.us/thredds/catalog.html)
-  * GetCaps
+  * [GetCaps](http://sos.glos.us/52n/sos/kvp?service=SOS&request=GetCapabilities&acceptVersions=1.0.0)
   * [IOOS Catalog](https://data.ioos.us/dataset?q=glos)
 
 #### Other Websites or Products supported
