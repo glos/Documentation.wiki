@@ -34,5 +34,6 @@ _See also [[Metadata|Metadata]] page._
   * ncSOS
   * [52N SOS](https://github.com/glos/Documentation/wiki/Data-Services-SOS)
   * [NCEI submittal](https://github.com/glos/Documentation/wiki/NODC-NetCDF)
+  * [GeoServer](https://github.com/glos/Documentation/wiki/Data-Services-GeoServer)
 
 _See also [[Applications|Application-Documentation]]_
