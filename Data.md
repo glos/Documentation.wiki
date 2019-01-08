@@ -28,7 +28,7 @@ _See also [[Metadata|Metadata]] page._
 * Excretion - Data Services
   * [Overview](https://github.com/glos/Documentation/wiki/Data-Services-Overview)
   * IOOS services
-  * TDS
+  * [TDS](https://github.com/glos/Documentation/wiki/Data-Services-TDS)
   * ERDDAP
   * WAF (RPS)
   * ncSOS
