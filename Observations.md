@@ -11,6 +11,7 @@ GLOS obtains near-realtime data from data providers (PIs) as XML files either th
 * [IOOS Inventory](https://drive.google.com/open?id=16A45ntx1snPutQK4x5qWVqsrUITM99Tc) - December 2018
 
 * Gliders
+  
   GLOS partners also collect data on glider missions. The glider data are submitted directly to the IOOS Glider DAC (Data Assembly Center). Glider data is currently accessible via the [GLOS Data Portal](https://portal.glos.us).
 
 _See also: [Server and Backend Documentation](https://github.com/glos/Documentation/wiki/Server-and-Backend-Documentation) for PI Cookbook and Metadata submission_
