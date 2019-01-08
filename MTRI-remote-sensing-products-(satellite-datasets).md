@@ -1,4 +1,5 @@
 Data are provided by the Michigan Tech Research Institute (MTRI).
+
 Imagery is displayed via the [GLOS Data Portal](https://portal.glos.us)
 
 * Lake Surface Temperature (MODIS)
