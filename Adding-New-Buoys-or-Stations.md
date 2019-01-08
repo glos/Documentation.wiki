@@ -15,4 +15,4 @@ Adding new buoys or stations:
    There is typically a time lag between time of adding to GN and appearance in Portal.  If station does not appear within a couple of hours, create a github ticket.
 
 ### Documentation
-* [Adding Stations to obs](https://drive.google.com/open?id=1XS5yPHkJ1ZcWH55z3P_vb0F5mIi5xvmu)
+* [Adding Stations to obs](https://docs.google.com/document/d/1I2c0dQ9jALEJaUcul7iR9ab3nbvnoKkMA0Y3PnJ6u7w/edit?usp=sharing)
