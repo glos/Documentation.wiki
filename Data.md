@@ -25,7 +25,7 @@ _See also [[Metadata|Metadata]] page._
   * [TDS/Thredds](https://github.com/glos/Documentation/wiki/TDS)
   * [52N SOS](https://github.com/glos/Documentation/wiki/52N-SOS)
 
-* Excretion
+* Excretion - Data Services
   * [Overview](https://github.com/glos/Documentation/wiki/Data-Services-Overview)
   * IOOS services
   * TDS
