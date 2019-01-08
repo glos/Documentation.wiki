@@ -1,4 +1,4 @@
-Data are provided by the Michigan Tech Research Institute (MTRI).
+GLOS harvests derived satellite products from the Michigan Tech Research Institute (MTRI) in netCDF and TIFF format weekly. These products, which consist currently of water surface temperature, natural color, and three different color-producing agents for each of the Great Lakes, are delivered only when cloud-free MODIS-AQUAcoverage is Great Lakes Observing System Data Management and Communications(GLOS-DMAC)6available for a given lake. The creation of these products is partially supported by GLOS, which displays the MTRI-derived products as provided and perform no additional processing.
 
 Imagery is displayed via the [GLOS Data Portal](https://portal.glos.us)
 
