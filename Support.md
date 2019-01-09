@@ -1,3 +1,5 @@
+Emails: dmac@glos.us ; metadata@glos.us
+
 * [github repositories](https://github.com/glos)
   There are currently 4 repos in the GLOS GitHub Site
   * [MyGLOS](https://github.com/glos/myglos) - contains all the issue tracking and content for the OceansMap [GLOS Data Portal](https://portal.glos.us)
