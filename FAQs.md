@@ -6,7 +6,7 @@
 
 * As a new scientist with a bunch of data in CSV format, how do I upload it to GLOS so it’s displayed on map? 
 
-* How do I add a new buoy to the DMAC?
+* [How do I add a new buoy to the DMAC?](https://github.com/glos/Documentation/wiki/Adding-New-Buoys-or-Stations)
 
 * How do I know whether the information on the IOOS inventory (and monthly RA reports) is correct? How do I update the form?
 
