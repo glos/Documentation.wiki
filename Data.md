@@ -7,6 +7,8 @@ Documents data sources, data types, formats, physical locations, data provider, 
 
 _See also [[Metadata|Metadata]] page._
 
+_See also [TDS Inventory](https://github.com/glos/Documentation/wiki/TDS-Inventory)_
+
 #### Data Types
 * Ingested
   * [Overview, including key activities](https://github.com/glos/Documentation/wiki/Dictionary_Ingested)
