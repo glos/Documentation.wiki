@@ -35,7 +35,7 @@ HECWFS (Huron to Erie Connecting Waterways Forecasting System) | GLERL | Current
 
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | ----- 
-NBS (Net Basin Supply) | GLERL | 
-Atmospherics (water surface temp, windspeed, etc.) | GLERL |
-Precipitation | GLERL |
-Air Temperature | GLERL |
+NBS (Net Basin Supply) | GLERL | Archival | | -->2013
+Atmospherics (water surface temp, windspeed, etc.) | GLERL | Archival | | -->013
+Precipitation | GLERL | Archival | | -->2013
+Air Temperature | GLERL | Archival | | -->2013
