@@ -4,7 +4,7 @@ The following tables show the products currently in the Thredds (TDS) Catalog wi
 
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | ----- 
-Buoys* | PIs | Current | Portal, GLBuoys, HABs Portal | PIs FTP data to GLOS, data is also from fixed sondes and meteorological stations
+Buoys* | PIs | Current | Portal, GLBuoys, HABs Portal | PIs FTP data to GLOS, *data is also from fixed sondes and meteorological stations
 In-Situ Water Temperature | MTRI | Current | Portal | MTRI submits annual backdata for use in portal
 GLEN (Great Lakes Environmental Network) | Great Lakes Environmental Network | Historical | Portal | Project based, at present we only have up through 2016, but have plans to recollect data
 ---
