@@ -9,6 +9,15 @@ In-Situ Water Temperature | MTRI | Current | Portal | MTRI submits annual backda
 GLEN (Great Lakes Environmental Network) | Great Lakes Environmental Network | Historical | Portal | Project based, at present we only have up through 2016, but have plans to recollect data
 ---
 
+**Category: Models**
+
+Dataset | Source | Status | Products | Notes
+------- | ------ | ------ | -------- | ----- 
+GLCFS (Great Lakes Coastal Forecasting System) | GLERL | Current | Portal, Point Query Tool
+HECWFS (Huron to Erie Connecting Waterways Forecasting System) | GLERL | Current | Portal, Restricted Spill Analysis viewer |
+
+---
+
 **Category: Satellite**
 
 Dataset | Source | Status | Products | Notes
@@ -22,20 +31,11 @@ Suspended Minerals | MTRI | Historical | Portal | NRT feed direct from MTRI, we 
 
 ---
 
-**Category: Models**
-
-Dataset | Source | Status | Products | Notes
-------- | ------ | ------ | -------- | ----- 
-GLCFS (Great Lakes Coastal Forecasting System) | GLERL | Current | Portal, Point Query Tool
-HECWFS (Huron to Erie Connecting Waterways Forecasting System) | GLERL | Current | Portal, Restricted Spill Analysis viewer |
-
----
-
 **Category: Water Levels**
 
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | ----- 
-Great Lakes Water Levels | Coordinating Committee on Great Lakes Basic Hydraulic and Hydrologic Data | Current* | | *at present last update was 2017 data but this should be current
+Great Lakes Water Levels | Coordinating Committee on Great Lakes Basic Hydraulic and Hydrologic Data | Current* | Supporting website http://www.greatlakescc.org/wp36/ | *at present last update was 2017 data but this should be current
 Canadian Water Levels | Canada Fisheries & Oceans | Current | Portal
 
 ---
@@ -51,18 +51,11 @@ Air Temperature | GLERL | Historical | | -->2013
 
 ---
 
-**Category: Cumulative Impact Assessment**
-
-Dataset | Source | Status | Products | Notes
-------- | ------ | ------ | -------- | ----- 
-Water Use | GLERL | Historical | Cumulative Impact Assessment Dashboard | CIA Project
-
----
-
 **Category: Research or other**
 
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | ----- 
+Water Use | GLERL | Historical | Cumulative Impact Assessment Dashboard | CIA Project
 Ranger3 | MTRI | Historical |   | Last updated 2013
 GLOP (Great Lakes Optical Properties) | MTRI | Historical | Portal | Last updated 2014, but link in Portal accesses
 GLEAM (Great Lakes Environmental Assessment & Mapping) | Univ Michigan | Historical | Portal | Project
