@@ -23,12 +23,12 @@ HECWFS (Huron to Erie Connecting Waterways Forecasting System) | GLERL | Current
 
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | -----
-Lake Surface Temperature | MTRI | Historical  | Portal | NRT feed direct from MTRI, we archive the previous year's data 
-Lake Surface Chlorophyll | MTRI | Historical  | Portal | NRT feed direct from MTRI, we archive the previous year's data 
-Natural Color Imagery | MTRI | Historical | Portal | NRT feed direct from MTRI, we archive the previous year's data 
-Lake Surface Chlorophyll | MTRI | Historical | Portal | NRT feed direct from MTRI, we archive the previous year's data 
-Color Dissolved Organic Matter | MTRI | Historical | Portal | NRT feed direct from MTRI, we archive the previous year's data 
-Suspended Minerals | MTRI | Historical | Portal | NRT feed direct from MTRI, we archive the previous year's data
+Lake Surface Temperature | MTRI | Current | Portal | NRT feed direct from MTRI, we archive back data  
+Lake Surface Chlorophyll | MTRI | Current| Portal | NRT feed direct from MTRI, we archive back data   
+Natural Color Imagery | MTRI | Current | Portal | NRT feed direct from MTRI, we archive back data  
+Lake Surface Chlorophyll | MTRI | Current | Portal | NRT feed direct from MTRI, we archive back data  
+Color Dissolved Organic Matter | MTRI | Current | Portal | NRT feed direct from MTRI, we archive back data  
+Suspended Minerals | MTRI | Current | Portal | NRT feed direct from MTRI, we archive back data  
 
 ---
 
