@@ -1,6 +1,11 @@
-The following table shows the products currently in the Thredds (TDS) Catalog with an indicator on use and notes:
+The following tables show the products currently in the Thredds (TDS) Catalog with an indicator on use and notes:
 
-Category | Dataset | Source | Status | Products | Notes
--------- | ------- | ------ | ------ | -------- | -----
-Satellite | Lake Surface Temperature | MTRI | Current Archival | Portal | NRT feed to portal is direct from MTRI however we archive at beginning of year the previous year's data 
-Satellite | Lake Surface Chlorophyll | MTRI | Current Archival | Portal | NRT feed to portal is direct from MTRI however we archive at beginning of year the previous year's data
+**Category: Satellite**
+Dataset | Source | Status | Products | Notes
+------- | ------ | ------ | -------- | -----
+Lake Surface Temperature | MTRI | Current Archival | Portal | NRT feed direct from MTRI, we archive the previous year's data 
+Lake Surface Chlorophyll | MTRI | Current Archival | Portal | NRT feed direct from MTRI, we archive the previous year's data 
+Natural Color Imagery | MTRI | Current Archival | Portal | NRT feed direct from MTRI, we archive the previous year's data 
+Lake Surface Chlorophyll | MTRI | Current Archival | Portal | NRT feed direct from MTRI, we archive the previous year's data 
+Color Dissolved Organic Matter | MTRI | Current Archival | Portal | NRT feed direct from MTRI, we archive the previous year's data 
+Suspended Minerals | MTRI | Current Archival | Portal | NRT feed direct from MTRI, we archive the previous year's data 
