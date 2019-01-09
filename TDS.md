@@ -1,5 +1,7 @@
 GLOS uses THREDDS to provide data services for numeric model and remote sensing datasets that cover the entire Great Lakes Basin, certain observation datasets that do not match the near real-time data model for continuous data sensors, and a subset of sensor data used for a custom HABs-related data viewer. 
 
+See also: [TDS Inventory](https://github.com/glos/Documentation/wiki/TDS-Inventory) for a list and uses of each of the datasets.
+
 There are five different data sources feeding data into the GLOS THREDDS catalog:
 
 * NOAA-GLERL GLCFS. GLOS harvests nowcast and 120-hour forecast model results (water temperature, waves and currents) together with meteorological forcing variables (wind, air temperature) from the Great Lakes Environmental Research Laboratory’s Great Lakes Coast Forecast System on a regular basis in netCDF format. Harvest status is shown on the GLOS Buoy and Model Status page (http://data.glos.us/status)
