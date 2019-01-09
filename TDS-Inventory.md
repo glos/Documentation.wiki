@@ -14,7 +14,7 @@ GLEN (Great Lakes Environmental Network) | Great Lakes Environmental Network | H
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | ----- 
 GLCFS (Great Lakes Coastal Forecasting System) | GLERL | Current | Portal, Point Query Tool
-HECWFS (Huron to Erie Connecting Waterways Forecasting System) | GLERL | Current | Portal, Spill Analysis viewer _restricted access_ |
+HECWFS (Huron to Erie Connecting Waterways Forecasting System) | GLERL | Current | Portal, Spill Analysis viewer | Spill viewer is _restricted access_
 
 ---
 
