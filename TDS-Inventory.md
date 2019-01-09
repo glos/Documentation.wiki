@@ -35,7 +35,7 @@ Suspended Minerals | MTRI | Historical | Portal | NRT feed direct from MTRI, we 
 
 Dataset | Source | Status | Products | Notes
 ------- | ------ | ------ | -------- | ----- 
-Great Lakes Water Levels | Coordinating Committee on Great Lakes Basic Hydraulic and Hydrologic Data | Current* | Supporting website http://www.greatlakescc.org/wp36/ | *at present last update was 2017 data but this should be current
+Great Lakes Water Levels | Coordinating Committee on Great Lakes Basic Hydraulic and Hydrologic Data | Current* | Supporting website http://www.greatlakescc.org/wp36/ | Binational agreement to support; *at present last update was 2017 data but this should be current
 Canadian Water Levels | Canada Fisheries & Oceans | Current | Portal
 
 ---
