@@ -5,7 +5,7 @@ metadata@glos.us
 See also: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoNetwork)
 * [Adding a Buoy to GN / Link to GLOS Data Portal (Rev. May 2019)](https://drive.google.com/open?id=139Fwxo8KNXgCWSVe1_Y62k8FbFNVosDc)
 * [Buoy Season - Troubleshooting (Rev. May 2019)](https://drive.google.com/open?id=1fnAoFM498h8Y8Tmqem4GwoyygwGQvDm2)
-* [Diagram GN to Portal](https://drive.google.com/open?id=1gqyx3REnd2eoaviT9rHQFNqgM9SBphQT)
+* [Diagram GN to Portal (Rev. May 2019)](https://drive.google.com/open?id=11NwNLUBBVata7P-NEUAbaIlBsghFro2l)
 
 ### Provider documents
 * [QAQC form - send with new metadata or annual reports](https://drive.google.com/open?id=1VGCsooswT6VrUhj6fzzF4mH75S_Pnx9B)
