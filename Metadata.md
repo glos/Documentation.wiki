@@ -3,7 +3,7 @@ metadata@glos.us
 
 ### Documentation
 See also: [GeoNetwork wiki page](https://github.com/glos/Documentation/wiki/GeoNetwork)
-* [Adding a Buoy to GN / Link to GLOS Data Portal](https://drive.google.com/open?id=1f2984gn_-E6b7B0T5IpRpvpvbqhFCiDs)
+* [Adding a Buoy to GN / Link to GLOS Data Portal (Rev. May 2019)](https://drive.google.com/open?id=139Fwxo8KNXgCWSVe1_Y62k8FbFNVosDc)
 * [Buoy Season - Troubleshooting](https://drive.google.com/open?id=1qoS02rYcbwc7p0k0XH6ykD5dBSVEC0BZ)
 * [Diagram GN to Portal](https://drive.google.com/open?id=1gqyx3REnd2eoaviT9rHQFNqgM9SBphQT)
 
