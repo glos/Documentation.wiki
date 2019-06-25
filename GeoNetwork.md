@@ -13,4 +13,4 @@ See also: [metadata wiki page](https://github.com/glos/Documentation/wiki/metada
 
 ### Links
 * [GLOS GeoNetwork 2.10 (current version)](http://data.glos.us/metadata)
-* [GeoNetwork Mailing List / Listserve (Link rev. Jun 2019](https://sourceforge.net/p/geonetwork/mailman/geonetwork-users/)
+* [GeoNetwork Mailing List / Listserve (Link updated Jun 2019)](https://sourceforge.net/p/geonetwork/mailman/geonetwork-users/)
