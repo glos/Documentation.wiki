@@ -9,7 +9,7 @@ See also: [metadata wiki page](https://github.com/glos/Documentation/wiki/metada
 
 * [User Manual for GeoNetwork 2.10](https://geonetwork-opensource.org/manuals/2.10.4/eng/users/index.html)
 * [Developer Manual for GeoNetwork 2.10](https://geonetwork-opensource.org/manuals/2.10.4/eng/developer/index.html)
-* [GeoNetwork OpenSource Documentation](http://geonetwork-opensource.org/docs.html) _NOTE: will point to most current version of software in production which is not be the version we are using._
+* [GeoNetwork OpenSource Documentation](http://geonetwork-opensource.org/docs.html) _NOTE: will point to most current version of software in production which is not the version we are using._
 
 
 ### Links
